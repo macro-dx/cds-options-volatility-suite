@@ -23,6 +23,7 @@ const els = {
   kpiUpfront: document.getElementById("kpi-upfront"),
   kpiRpv01: document.getElementById("kpi-rpv01"),
   kpiCs01: document.getElementById("kpi-cs01"),
+  kpiRelContext: document.getElementById("kpi-rel-context"),
   kpiCvaCsa: document.getElementById("kpi-cva-csa"),
   kpiCvaNet: document.getElementById("kpi-cva-net"),
   kpiNetBenefit: document.getElementById("kpi-net-benefit"),
@@ -147,17 +148,22 @@ function setupSliders() {
 }
 
 function setupEvents() {
-  els.btnToggleBrief.addEventListener("click", () => {
-    const isHidden = els.execBriefGrid.hasAttribute("hidden");
-    if (isHidden) {
+  const chev = els.btnToggleBrief.querySelector(".brief-chevron");
+  function setBriefOpen(open) {
+    if (open) {
       els.execBriefGrid.removeAttribute("hidden");
-      els.btnToggleBrief.textContent = "Hide brief";
-      els.btnToggleBrief.setAttribute("aria-expanded", "true");
     } else {
       els.execBriefGrid.setAttribute("hidden", "");
-      els.btnToggleBrief.textContent = "Show executive brief";
-      els.btnToggleBrief.setAttribute("aria-expanded", "false");
     }
+    if (chev) chev.classList.toggle("is-open", open);
+    els.btnToggleBrief.setAttribute("aria-expanded", String(open));
+    try { sessionStorage.setItem("credit_suite_brief_open", open ? "1" : "0"); } catch {}
+  }
+  try {
+    if (sessionStorage.getItem("credit_suite_brief_open") === "0") setBriefOpen(false);
+  } catch {}
+  els.btnToggleBrief.addEventListener("click", () => {
+    setBriefOpen(els.execBriefGrid.hasAttribute("hidden"));
   });
 
   els.sectorRadios.forEach((r) => {
@@ -210,9 +216,11 @@ function renderTickerRail(etf) {
     const label = document.createElement("label");
     label.className = "ticker-choice";
     const checked = item.ticker === state.currentTicker ? "checked" : "";
+    const dotCls =
+      item.cds_5y_bps > 100 ? "dot-warn" : item.cds_5y_bps >= 70 ? "dot-mid" : "dot-safe";
     label.innerHTML = `
       <input type="radio" name="issuer-choice" value="${escapeHtml(item.ticker)}" ${checked} />
-      <span>${escapeHtml(item.ticker)} <small>${item.cds_5y_bps.toFixed(0)}bp</small></span>
+      <span>${escapeHtml(item.ticker)} <small>${item.cds_5y_bps.toFixed(0)}bp<i class="risk-dot ${dotCls}"></i></small></span>
     `;
     const input = label.querySelector("input");
     input.addEventListener("change", () => {
@@ -326,10 +334,10 @@ function renderAll(data) {
   const fy = cds.five_y;
   const sig = options.signal;
 
-  els.heading.textContent = `${company.name} (${company.ticker})`;
-  els.meta.textContent = `${company.etf} ${company.sector} | Rating: ${company.rating} | Spot $${company.spot_price.toFixed(
+  els.heading.innerHTML = `${escapeHtml(company.name)} <span class="font-quant" style="font-size:0.84em;color:var(--ink-muted);font-weight:600;">(${escapeHtml(company.ticker)})</span>`;
+  els.meta.innerHTML = `${escapeHtml(company.etf)} ${escapeHtml(company.sector)} &middot; Rating <span class="font-quant" style="color:var(--ink);">${escapeHtml(company.rating)}</span> &middot; Spot <span class="font-quant" style="color:var(--ink);">$${company.spot_price.toFixed(
     2
-  )} | Benchmark date: ${market_context.as_of_date}`;
+  )}</span> &middot; Benchmark ${escapeHtml(market_context.as_of_date)}`;
 
   // KPIs
   els.kpiCds.textContent = `${fy.par_spread_bps.toFixed(1)} bps`;
@@ -337,6 +345,19 @@ function renderAll(data) {
   els.kpiUpfront.textContent = `${upSign}${fy.upfront_pct.toFixed(2)}% upf`;
   els.kpiRpv01.textContent = `RPV01 ${fy.rpv01.toFixed(2)}`;
   els.kpiCs01.textContent = `CS01 ($10M): $${Number(fy.cs01_usd).toLocaleString()} / bp`;
+
+  if (state.summary && els.kpiRelContext) {
+    const peers = state.summary.issuers
+      .filter((i) => i.etf === company.etf)
+      .map((i) => i.cds_5y_bps)
+      .sort((a, b) => a - b);
+    if (peers.length) {
+      const med = peers[Math.floor(peers.length / 2)];
+      const diff = fy.par_spread_bps - med;
+      const dSign = diff >= 0 ? "+" : "\u2212";
+      els.kpiRelContext.innerHTML = `vs. ${escapeHtml(company.etf)} median <span class="font-quant" style="color:var(--ink);font-weight:600;">${med.toFixed(0)}bp</span> (${dSign}${Math.abs(diff).toFixed(0)}bp)`;
+    }
+  }
 
   els.kpiCvaCsa.textContent = `$${isda_cva.cva_csa_k.toFixed(1)}k`;
   els.kpiCvaNet.textContent = `Netted $${isda_cva.cva_netted_k.toFixed(1)}k`;
