@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CDS Spread &amp; Option-Implied Volatility Suite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="https://github.com/macro-dx/cds-options-volatility-suite" class="brand-wordmark" target="_blank" rel="noopener noreferrer">
+          CDS &amp; Option Vol Suite
+        </a>
+        <span class="header-divider" aria-hidden="true">/</span>
+        <span class="header-subtitle">ISDA netting, CVA &amp; implied skew</span>
+      </div>
+      <nav class="header-nav" aria-label="Primary links">
+        <a href="https://github.com/macro-dx/cds-options-volatility-suite" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="/docs" target="_blank" rel="noopener noreferrer">API Docs</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-workspace">
+    <!-- Collapsible Executive Brief -->
+    <section class="exec-brief" aria-labelledby="exec-brief-heading">
+      <div class="exec-brief-top">
+        <div>
+          <h1 id="exec-brief-heading">CDS Spread &amp; Option-Implied Volatility Suite</h1>
+          <p class="exec-lead">
+            Integrating ISDA CDS hazard bootstrapping, bilateral netting and CSA collateralized CVA/PFE analytics, and equity option implied volatility skew for counterparty risk management.
+          </p>
+        </div>
+        <button type="button" id="btn-toggle-brief" class="brief-toggle-btn" aria-expanded="true" aria-controls="exec-brief-grid">
+          Hide brief
+        </button>
+      </div>
+
+      <div id="exec-brief-grid" class="exec-brief-grid">
+        <article class="brief-col">
+          <h2>What this model does</h2>
+          <p>
+            Bootstraps 1Y to 10Y Credit Default Swap hazard rates and CS01 sensitivities under ISDA quarterly conventions, simulates multi-trade derivative exposures under Gross, ISDA Netting, and CSA Collateral regimes to price CVA and 95% PFE, and benchmarks credit spreads against equity option put-call skew.
+          </p>
+        </article>
+
+        <article class="brief-col">
+          <h2>Desk fit &amp; decision value</h2>
+          <p>
+            Directly reflects day-to-day wholesale counterparty credit and derivatives structuring workflows: quantifying how ISDA close-out netting and CSA collateral thresholds reduce CVA and peak exposure, while monitoring deep out-of-the-money put skew as an independent tail-risk cross-check.
+          </p>
+        </article>
+
+        <article class="brief-col">
+          <h2>Acknowledged limitations</h2>
+          <p>
+            Single-name CDS liquidity varies across issuers, so spreads are anchored to rating-tier benchmarks with issuer basis adjustments. CVA simulations assume independence between exposure and counterparty default (ignoring wrong-way risk), and option chains reflect equity-market liquidity conditions.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 1-Click Curated Issuer Switcher -->
+    <section class="issuer-console" aria-label="Curated issuer selection">
+      <div class="console-top">
+        <div class="issuer-identity">
+          <h2 id="company-heading" class="issuer-title">Loading counterparties...</h2>
+          <p id="company-meta" class="muted-copy">
+            Selected universe: top 5 holdings by weight across Consumer Staples (XLP), Industrials (XLI), and Materials (XLB).
+          </p>
+        </div>
+
+        <div class="mode-wrap">
+          <span class="field-label" id="regime-label">Exposure view</span>
+          <div class="segmented-control" role="radiogroup" aria-labelledby="regime-label">
+            <label class="segment-option">
+              <input type="radio" name="exp-metric" value="pfe" checked />
+              <span>95% PFE</span>
+            </label>
+            <label class="segment-option">
+              <input type="radio" name="exp-metric" value="ee" />
+              <span>Expected Exp. (EE)</span>
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="selector-strip">
+        <div class="sector-filter" role="radiogroup" aria-label="Sector ETF filter">
+          <label class="sector-pill">
+            <input type="radio" name="sector-filter" value="ALL" checked />
+            <span>All (15)</span>
+          </label>
+          <label class="sector-pill">
+            <input type="radio" name="sector-filter" value="XLP" />
+            <span>XLP Staples</span>
+          </label>
+          <label class="sector-pill">
+            <input type="radio" name="sector-filter" value="XLI" />
+            <span>XLI Industrials</span>
+          </label>
+          <label class="sector-pill">
+            <input type="radio" name="sector-filter" value="XLB" />
+            <span>XLB Materials</span>
+          </label>
+        </div>
+
+        <div id="ticker-rail" class="ticker-rail" role="radiogroup" aria-label="Select curated counterparty"></div>
+      </div>
+    </section>
+
+    <!-- Row 1: 4 Uniform shadcn/ui Light KPI Cards -->
+    <section class="kpi-grid" aria-label="Key CDS, CVA, and option skew metrics">
+      <article class="kpi-surface">
+        <div class="kpi-top-row">
+          <span class="kpi-label">5Y CDS par spread</span>
+          <span id="kpi-upfront" class="kpi-delta">--</span>
+        </div>
+        <div class="kpi-value-row">
+          <span id="kpi-cds" class="kpi-value">--</span>
+          <span id="kpi-rpv01" class="kpi-sub">--</span>
+        </div>
+        <p id="kpi-cs01" class="kpi-footnote">CS01 ($10M notional): --</p>
+      </article>
+
+      <article class="kpi-surface">
+        <span class="kpi-label">Unilateral CVA (ISDA + CSA)</span>
+        <div class="kpi-value-row">
+          <span id="kpi-cva-csa" class="kpi-value">--</span>
+          <span id="kpi-cva-net" class="kpi-sub">--</span>
+        </div>
+        <p id="kpi-net-benefit" class="kpi-footnote">Netting / CSA mitigation: --</p>
+      </article>
+
+      <article class="kpi-surface">
+        <span class="kpi-label">Peak 95% PFE ($50M book)</span>
+        <div class="kpi-value-row">
+          <span id="kpi-pfe-csa" class="kpi-value">--</span>
+          <span id="kpi-pfe-gross" class="kpi-sub">--</span>
+        </div>
+        <p id="kpi-epe" class="kpi-footnote">Average EPE (CSA / Netted): --</p>
+      </article>
+
+      <article class="kpi-surface">
+        <span class="kpi-label">ATM implied vol &amp; 25&Delta; skew</span>
+        <div class="kpi-value-row">
+          <span id="kpi-atm-iv" class="kpi-value">--</span>
+          <span id="kpi-skew" class="kpi-sub">--</span>
+        </div>
+        <p id="kpi-opt-signal" class="kpi-footnote">Option-implied spread: --</p>
+      </article>
+    </section>
+
+    <!-- Accessible Tabbed Workbench -->
+    <section class="workbench-section" aria-label="Counterparty risk workbench">
+      <div class="tablist" role="tablist" aria-label="Analytics views">
+        <button type="button" role="tab" id="tab-overview" aria-selected="true" tabindex="0">
+          ISDA exposure &amp; vol skew
+        </button>
+        <button type="button" role="tab" id="tab-overrides" aria-selected="false" tabindex="-1">
+          ISDA / CSA &amp; CDS overrides
+        </button>
+        <button type="button" role="tab" id="tab-cds" aria-selected="false" tabindex="-1">
+          Bootstrapped CDS curve
+        </button>
+        <button type="button" role="tab" id="tab-universe" aria-selected="false" tabindex="-1">
+          Universe comparison (15)
+        </button>
+      </div>
+
+      <!-- Panel 1: Charts -->
+      <div role="tabpanel" id="panel-overview" aria-labelledby="tab-overview" tabindex="0">
+        <div class="panel-body">
+          <div class="charts-grid">
+            <div class="chart-panel">
+              <div class="panel-header-row">
+                <div>
+                  <h2 id="exp-chart-title">ISDA 95% PFE profile (Gross vs. Netted vs. CSA)</h2>
+                  <p class="muted-copy">Hover across the 5-year swap horizon to compare legal netting and CSA collateral mitigation.</p>
+                </div>
+                <div class="chart-legend" aria-hidden="true">
+                  <span class="legend-item"><i class="swatch swatch-gross"></i>Gross</span>
+                  <span class="legend-item"><i class="swatch swatch-net"></i>ISDA Netted</span>
+                  <span class="legend-item"><i class="swatch swatch-csa"></i>ISDA + CSA</span>
+                </div>
+              </div>
+              <div id="exposure-chart" class="chart-canvas" role="img" aria-label="ISDA exposure profile chart"></div>
+              <div id="exposure-readout" class="interactive-readout" aria-live="polite">
+                Hover over the exposure curve to inspect quarterly Gross, Netted, and CSA exposure.
+              </div>
+            </div>
+
+            <div class="chart-panel">
+              <div class="panel-header-row">
+                <div>
+                  <h2>Option-implied volatility smile &amp; tail skew</h2>
+                  <p class="muted-copy">Strike moneyness (75% to 125%) vs. implied volatility. Steep left-tail put wings signal elevated jump risk.</p>
+                </div>
+              </div>
+              <div id="smile-chart" class="chart-canvas" role="img" aria-label="Option implied volatility smile chart"></div>
+              <div id="smile-readout" class="interactive-readout" aria-live="polite">
+                Hover over any strike moneyness point to inspect implied volatility.
+              </div>
+            </div>
+          </div>
+
+          <div class="brief-strip">
+            <div class="brief-header">
+              <div>
+                <h2>Credit summary brief</h2>
+                <p class="muted-copy">Generates a concise counterparty risk summary grounded strictly in the computed outputs above (limited to 2 briefs per visitor).</p>
+              </div>
+              <form id="brief-form" class="brief-controls">
+                <label for="brief-access-code" class="sr-only">Application access code</label>
+                <input
+                  type="password"
+                  id="brief-access-code"
+                  class="access-input"
+                  placeholder="Access code"
+                  autocomplete="off"
+                  required
+                />
+                <button type="submit" id="btn-generate-brief" class="primary-btn">
+                  Generate credit brief
+                </button>
+              </form>
+            </div>
+            <div id="brief-output" class="brief-content" hidden></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 2: Overrides -->
+      <div role="tabpanel" id="panel-overrides" aria-labelledby="tab-overrides" hidden="until-found">
+        <div class="panel-body">
+          <div class="overrides-layout">
+            <div class="sliders-column">
+              <h2>ISDA / CSA &amp; CDS stress overrides</h2>
+              <p class="muted-copy">
+                Negotiate CSA collateral thresholds, margin period of risk, portfolio correlation, and credit spread shocks to see live CVA and PFE impact.
+              </p>
+
+              <div class="slider-group">
+                <div class="slider-label-row">
+                  <label for="slider-threshold">CSA unsecured threshold ($M)</label>
+                  <span id="val-threshold" class="slider-val">$2.0M</span>
+                </div>
+                <input type="range" id="slider-threshold" min="0" max="15" step="0.5" value="2" aria-valuetext="2.0 million dollars" />
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-label-row">
+                  <label for="slider-mpor">Margin period of risk (MPOR, business days)</label>
+                  <span id="val-mpor" class="slider-val">10 days</span>
+                </div>
+                <input type="range" id="slider-mpor" min="5" max="20" step="1" value="10" aria-valuetext="10 business days" />
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-label-row">
+                  <label for="slider-corr">Cross-trade correlation (&rho;)</label>
+                  <span id="val-corr" class="slider-val">-0.35</span>
+                </div>
+                <input type="range" id="slider-corr" min="-0.45" max="0.85" step="0.05" value="-0.35" aria-valuetext="-0.35" />
+              </div>
+
+              <div class="slider-group">
+                <div class="slider-label-row">
+                  <label for="slider-shock">Parallel CDS spread shock (bps)</label>
+                  <span id="val-shock" class="slider-val">0 bps</span>
+                </div>
+                <input type="range" id="slider-shock" min="-30" max="300" step="10" value="0" aria-valuetext="0 basis points" />
+              </div>
+
+              <div class="overrides-actions">
+                <button type="button" id="btn-apply-overrides" class="primary-btn">
+                  Recompute CVA &amp; PFE
+                </button>
+                <button type="button" id="btn-reset-overrides" class="ghost-btn">
+                  Reset ISDA defaults
+                </button>
+                <span id="override-status" class="muted-copy" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <aside class="methodology-note">
+              <h2>Counterparty risk specification</h2>
+              <p class="muted-copy">
+                Unilateral CVA integrates discounted Expected Positive Exposure against marginal default probabilities bootstrapped from the counterparty's 1Y to 10Y CDS curve. Under a Credit Support Annex (CSA), collateral mitigates exposure above the unsecured threshold subject to Minimum Transfer Amount and MPOR close-out lag.
+              </p>
+              <dl class="spec-list">
+                <div><dt>Options expiration</dt><dd id="spec-expiry">--</dd></div>
+                <div><dt>60-day realized equity vol</dt><dd id="spec-rvol">--</dd></div>
+                <div><dt>Option vs. CDS signal</dt><dd id="spec-regime">--</dd></div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 3: Bootstrapped CDS Curve -->
+      <div role="tabpanel" id="panel-cds" aria-labelledby="tab-cds" hidden="until-found">
+        <div class="panel-body">
+          <h2>Bootstrapped ISDA CDS term structure (1Y to 10Y)</h2>
+          <p class="muted-copy">
+            Quarterly premium and protection leg calibration with accrued-on-default adjustment and 100 bps IG standard running coupon convention.
+          </p>
+          <div tabindex="0" role="region" aria-labelledby="cds-table-caption" class="table-wrapper">
+            <table id="cds-table">
+              <caption id="cds-table-caption" class="sr-only">Bootstrapped ISDA CDS hazard rates and sensitivities</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Tenor</th>
+                  <th scope="col">Par CDS (bps)</th>
+                  <th scope="col">Fwd hazard</th>
+                  <th scope="col">Survival</th>
+                  <th scope="col">Cum. PD</th>
+                  <th scope="col">Risky PV01</th>
+                  <th scope="col">Upfront (%)</th>
+                  <th scope="col">CS01 ($10M)</th>
+                </tr>
+              </thead>
+              <tbody id="cds-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- Panel 4: Universe Comparison -->
+      <div role="tabpanel" id="panel-universe" aria-labelledby="tab-universe" hidden="until-found">
+        <div class="panel-body">
+          <h2>Curated 15-counterparty comparison</h2>
+          <p class="muted-copy">
+            Sorted by 5Y CDS par spread. Click any row to load its full ISDA netting, CVA, and option skew profile.
+          </p>
+          <div tabindex="0" role="region" aria-labelledby="universe-table-caption" class="table-wrapper">
+            <table id="universe-table">
+              <caption id="universe-table-caption" class="sr-only">Counterparty credit and option skew comparison across 15 issuers</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Counterparty</th>
+                  <th scope="col">ETF</th>
+                  <th scope="col">Rating</th>
+                  <th scope="col">5Y CDS</th>
+                  <th scope="col">Gross CVA</th>
+                  <th scope="col">CSA CVA</th>
+                  <th scope="col">Peak CSA PFE</th>
+                  <th scope="col">ATM IV</th>
+                  <th scope="col">25&Delta; Skew</th>
+                </tr>
+              </thead>
+              <tbody id="universe-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Fernando Nu&ntilde;o, CFA &middot; Counterparty Credit &amp; Volatility Research</span>
+      <span id="footer-timestamp" class="muted-copy">Snapshot updated: --</span>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+{
+  "run_id": "b75eaeff-79d9-488a-b47e-1bf7f40a6137",
+  "generated_at": "2026-12-20T00:25:16.608179+00:00",
+  "company": {
+    "ticker": "LIN",
+    "name": "Linde plc",
+    "etf": "XLB",
+    "sector": "Materials",
+    "rating": "A",
+    "spot_price": 494.15
+  },
+  "cds": {
+    "running_coupon_bps": 100.0,
+    "five_y": {
+      "tenor_years": 5.0,
+      "par_spread_bps": 72.0,
+      "forward_hazard_bps": 168.9,
+      "survival_pct": 94.058,
+      "cum_pd_pct": 5.942,
+      "rpv01": 4.3683,
+      "upfront_pct": -1.223,
+      "cs01_usd": 4368.0,
+      "protection_leg_bps": 314.5
+    },
+    "curve": [
+      {
+        "tenor_years": 1.0,
+        "par_spread_bps": 34.6,
+        "forward_hazard_bps": 57.3,
+        "survival_pct": 99.429,
+        "cum_pd_pct": 0.571,
+        "rpv01": 0.9714,
+        "upfront_pct": -0.636,
+        "cs01_usd": 971.0,
+        "protection_leg_bps": 33.6
+      },
+      {
+        "tenor_years": 3.0,
+        "par_spread_bps": 54.7,
+        "forward_hazard_bps": 108.8,
+        "survival_pct": 97.289,
+        "cum_pd_pct": 2.711,
+        "rpv01": 2.7689,
+        "upfront_pct": -1.254,
+        "cs01_usd": 2769.0,
+        "protection_leg_bps": 151.5
+      },
+      {
+        "tenor_years": 5.0,
+        "par_spread_bps": 72.0,
+        "forward_hazard_bps": 168.9,
+        "survival_pct": 94.058,
+        "cum_pd_pct": 5.942,
+        "rpv01": 4.3683,
+        "upfront_pct": -1.223,
+        "cs01_usd": 4368.0,
+        "protection_leg_bps": 314.5
+      },
+      {
+        "tenor_years": 7.0,
+        "par_spread_bps": 82.8,
+        "forward_hazard_bps": 192.8,
+        "survival_pct": 90.5,
+        "cum_pd_pct": 9.5,
+        "rpv01": 5.7755,
+        "upfront_pct": -0.993,
+        "cs01_usd": 5776.0,
+        "protection_leg_bps": 478.2
+      },
+      {
+        "tenor_years": 10.0,
+        "par_spread_bps": 92.2,
+        "forward_hazard_bps": 202.8,
+        "survival_pct": 85.159,
+        "cum_pd_pct": 14.841,
+        "rpv01": 7.5634,
+        "upfront_pct": -0.593,
+        "cs01_usd": 7563.0,
+        "protection_leg_bps": 697.0
+      }
+    ]
+  },
+  "isda_cva": {
+    "cva_gross_k": 81.7,
+    "cva_netted_k": 30.5,
+    "cva_csa_k": 20.6,
+    "netting_benefit_pct": 62.7,
+    "csa_mitigation_pct": 32.5,
+    "peak_pfe_gross_m": 6.66,
+    "peak_pfe_netted_m": 4.87,
+    "peak_pfe_csa_m": 2.35,
+    "epe_netted_m": 0.95,
+    "epe_csa_m": 0.64,
+    "profile": [
+      {
+        "year": 0.25,
+        "ee_gross_m": 1.24,
+        "ee_netted_m": 0.45,
+        "ee_csa_m": 0.18,
+        "pfe95_gross_m": 2.68,
+        "pfe95_netted_m": 1.88,
+        "pfe95_csa_m": 0.75
+      },
+      {
+        "year": 0.5,
+        "ee_gross_m": 1.74,
+        "ee_netted_m": 0.65,
+        "ee_csa_m": 0.47,
+        "pfe95_gross_m": 3.79,
+        "pfe95_netted_m": 2.65,
+        "pfe95_csa_m": 1.93
+      },
+      {
+        "year": 0.75,
+        "ee_gross_m": 2.1,
+        "ee_netted_m": 0.81,
+        "ee_csa_m": 0.59,
+        "pfe95_gross_m": 4.52,
+        "pfe95_netted_m": 3.33,
+        "pfe95_csa_m": 2.19
+      },
+      {
+        "year": 1.0,
+        "ee_gross_m": 2.34,
+        "ee_netted_m": 0.9,
+        "ee_csa_m": 0.65,
+        "pfe95_gross_m": 5.15,
+        "pfe95_netted_m": 3.74,
+        "pfe95_csa_m": 2.26
+      },
+      {
+        "year": 1.25,
+        "ee_gross_m": 2.57,
+        "ee_netted_m": 0.98,
+        "ee_csa_m": 0.68,
+        "pfe95_gross_m": 5.77,
+        "pfe95_netted_m": 3.97,
+        "pfe95_csa_m": 2.35
+      },
+      {
+        "year": 1.5,
+        "ee_gross_m": 2.7,
+        "ee_netted_m": 1.01,
+        "ee_csa_m": 0.69,
+        "pfe95_gross_m": 5.93,
+        "pfe95_netted_m": 4.29,
+        "pfe95_csa_m": 2.28
+      },
+      {
+        "year": 1.75,
+        "ee_gross_m": 2.86,
+        "ee_netted_m": 1.06,
+        "ee_csa_m": 0.7,
+        "pfe95_gross_m": 6.24,
+        "pfe95_netted_m": 4.51,
+        "pfe95_csa_m": 2.3
+      },
+      {
+        "year": 2.0,
+        "ee_gross_m": 2.94,
+        "ee_netted_m": 1.1,
+        "ee_csa_m": 0.72,
+        "pfe95_gross_m": 6.47,
+        "pfe95_netted_m": 4.56,
+        "pfe95_csa_m": 2.32
+      },
+      {
+        "year": 2.25,
+        "ee_gross_m": 3.0,
+        "ee_netted_m": 1.13,
+        "ee_csa_m": 0.71,
+        "pfe95_gross_m": 6.45,
+        "pfe95_netted_m": 4.71,
+        "pfe95_csa_m": 2.27
+      },
+      {
+        "year": 2.5,
+        "ee_gross_m": 3.03,
+        "ee_netted_m": 1.14,
+        "ee_csa_m": 0.71,
+        "pfe95_gross_m": 6.64,
+        "pfe95_netted_m": 4.76,
+        "pfe95_csa_m": 2.3
+      },
+      {
+        "year": 2.75,
+        "ee_gross_m": 3.04,
+        "ee_netted_m": 1.16,
+        "ee_csa_m": 0.72,
+        "pfe95_gross_m": 6.66,
+        "pfe95_netted_m": 4.87,
+        "pfe95_csa_m": 2.27
+      },
+      {
+        "year": 3.0,
+        "ee_gross_m": 3.01,
+        "ee_netted_m": 1.13,
+        "ee_csa_m": 0.71,
+        "pfe95_gross_m": 6.65,
+        "pfe95_netted_m": 4.78,
+        "pfe95_csa_m": 2.18
+      },
+      {
+        "year": 3.25,
+        "ee_gross_m": 2.97,
+        "ee_netted_m": 1.11,
+        "ee_csa_m": 0.71,
+        "pfe95_gross_m": 6.49,
+        "pfe95_netted_m": 4.66,
+        "pfe95_csa_m": 2.2
+      },
+      {
+        "year": 3.5,
+        "ee_gross_m": 2.92,
+        "ee_netted_m": 1.1,
+        "ee_csa_m": 0.71,
+        "pfe95_gross_m": 6.48,
+        "pfe95_netted_m": 4.58,
+        "pfe95_csa_m": 2.22
+      },
+      {
+        "year": 3.75,
+        "ee_gross_m": 2.83,
+        "ee_netted_m": 1.05,
+        "ee_csa_m": 0.69,
+        "pfe95_gross_m": 6.34,
+        "pfe95_netted_m": 4.49,
+        "pfe95_csa_m": 2.16
+      },
+      {
+        "year": 4.0,
+        "ee_gross_m": 2.71,
+        "ee_netted_m": 1.0,
+        "ee_csa_m": 0.68,
+        "pfe95_gross_m": 5.96,
+        "pfe95_netted_m": 4.15,
+        "pfe95_csa_m": 2.13
+      },
+      {
+        "year": 4.25,
+        "ee_gross_m": 2.57,
+        "ee_netted_m": 0.94,
+        "ee_csa_m": 0.66,
+        "pfe95_gross_m": 5.66,
+        "pfe95_netted_m": 3.94,
+        "pfe95_csa_m": 2.08
+      },
+      {
+        "year": 4.5,
+        "ee_gross_m": 2.37,
+        "ee_netted_m": 0.88,
+        "ee_csa_m": 0.64,
+        "pfe95_gross_m": 5.05,
+        "pfe95_netted_m": 3.72,
+        "pfe95_csa_m": 2.07
+      },
+      {
+        "year": 4.75,
+        "ee_gross_m": 2.09,
+        "ee_netted_m": 0.76,
+        "ee_csa_m": 0.6,
+        "pfe95_gross_m": 4.65,
+        "pfe95_netted_m": 3.27,
+        "pfe95_csa_m": 1.96
+      },
+      {
+        "year": 5.0,
+        "ee_gross_m": 1.99,
+        "ee_netted_m": 0.72,
+        "ee_csa_m": 0.58,
+        "pfe95_gross_m": 4.45,
+        "pfe95_netted_m": 3.14,
+        "pfe95_csa_m": 2.05
+      }
+    ]
+  },
+  "options": {
+    "expiry": "60D Constant Maturity",
+    "source": "REALIZED_VOL_SKEW_MODEL",
+    "realized_vol_60d_pct": 18.1,
+    "signal": {
+      "atm_iv_pct": 19.2,
+      "put25_iv_pct": 21.6,
+      "call25_iv_pct": 17.4,
+      "skew_25d_pts": 4.2,
+      "otm80_put_iv_pct": 27.0,
+      "option_implied_cds_bps": 61.7,
+      "option_cds_basis_bps": -10.3,
+      "signal_regime": "Options skew aligned with credit spreads"
+    },
+    "smile": [
+      {
+        "moneyness_pct": 75,
+        "strike": 370.61,
+        "iv_pct": 29.6
+      },
+      {
+        "moneyness_pct": 80,
+        "strike": 395.32,
+        "iv_pct": 27.0
+      },
+      {
+        "moneyness_pct": 85,
+        "strike": 420.03,
+        "iv_pct": 24.6
+      },
+      {
+        "moneyness_pct": 90,
+        "strike": 444.73,
+        "iv_pct": 22.6
+      },
+      {
+        "moneyness_pct": 95,
+        "strike": 469.44,
+        "iv_pct": 20.7
+      },
+      {
+        "moneyness_pct": 100,
+        "strike": 494.15,
+        "iv_pct": 19.2
+      },
+      {
+        "moneyness_pct": 105,
+        "strike": 518.86,
+        "iv_pct": 17.9
+      },
+      {
+        "moneyness_pct": 110,
+        "strike": 543.56,
+        "iv_pct": 16.9
+      },
+      {
+        "moneyness_pct": 115,
+        "strike": 568.27,
+        "iv_pct": 16.2
+      },
+      {
+        "moneyness_pct": 120,
+        "strike": 592.98,
+        "iv_pct": 15.8
+      },
+      {
+        "moneyness_pct": 125,
+        "strike": 617.69,
+        "iv_pct": 15.6
+      }
+    ]
+  },
+  "market_context": {
+    "rates_source": "FALLBACK_CURVE",
+    "as_of_date": "2026-12-19",
+    "treasury_pct": {
+      "1Y": 4.2,
+      "2Y": 4.25,
+      "5Y": 4.4,
+      "10Y": 4.55
+    }
+  },
+  "params": {
+    "recovery_rate": 0.4,
+    "cds_spread_shock_bps": 0.0,
+    "notional_cds_m": 10.0,
+    "portfolio_notional_m": 50.0,
+    "csa_threshold_m": 2.0,
+    "csa_mta_m": 0.25,
+    "mpor_days": 10,
+    "trade_correlation": -0.35
+  }
+}
