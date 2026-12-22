@@ -1,13 +1,13 @@
 {
-  "run_id": "f5fac887-7766-4899-b464-cbfa2e20470d",
-  "generated_at": "2026-12-20T00:25:16.481067+00:00",
+  "run_id": "a99e418e-4278-4446-b01e-14c0e5550b5b",
+  "generated_at": "2026-12-22T03:37:04.898324+00:00",
   "company": {
     "ticker": "WMT",
     "name": "Walmart Inc.",
     "etf": "XLP",
     "sector": "Consumer Staples",
     "rating": "AA",
-    "spot_price": 121.78
+    "spot_price": 121.66
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -275,80 +275,80 @@
     ]
   },
   "options": {
-    "expiry": "2027-02-19",
-    "source": "LISTED_OPTIONS_CHAIN",
+    "expiry": "60D Constant Maturity",
+    "source": "REALIZED_VOL_SKEW_MODEL",
     "realized_vol_60d_pct": 22.7,
     "signal": {
-      "atm_iv_pct": 27.7,
-      "put25_iv_pct": 30.1,
-      "call25_iv_pct": 27.7,
-      "skew_25d_pts": 2.4,
-      "otm80_put_iv_pct": 38.8,
-      "option_implied_cds_bps": 93.1,
-      "option_cds_basis_bps": 35.1,
-      "signal_regime": "Options pricing elevated crash tail vs. CDS"
+      "atm_iv_pct": 24.1,
+      "put25_iv_pct": 26.6,
+      "call25_iv_pct": 22.4,
+      "skew_25d_pts": 4.2,
+      "otm80_put_iv_pct": 31.9,
+      "option_implied_cds_bps": 70.5,
+      "option_cds_basis_bps": 12.5,
+      "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 91.33,
-        "iv_pct": 44.0
+        "strike": 91.25,
+        "iv_pct": 34.5
       },
       {
         "moneyness_pct": 80,
-        "strike": 97.42,
-        "iv_pct": 38.8
+        "strike": 97.33,
+        "iv_pct": 31.9
       },
       {
         "moneyness_pct": 85,
-        "strike": 103.51,
-        "iv_pct": 34.6
+        "strike": 103.41,
+        "iv_pct": 29.5
       },
       {
         "moneyness_pct": 90,
-        "strike": 109.6,
-        "iv_pct": 31.3
+        "strike": 109.49,
+        "iv_pct": 27.5
       },
       {
         "moneyness_pct": 95,
-        "strike": 115.69,
-        "iv_pct": 29.0
+        "strike": 115.58,
+        "iv_pct": 25.6
       },
       {
         "moneyness_pct": 100,
-        "strike": 121.78,
-        "iv_pct": 27.7
+        "strike": 121.66,
+        "iv_pct": 24.1
       },
       {
         "moneyness_pct": 105,
-        "strike": 127.87,
-        "iv_pct": 27.4
+        "strike": 127.74,
+        "iv_pct": 22.8
       },
       {
         "moneyness_pct": 110,
-        "strike": 133.96,
-        "iv_pct": 28.0
+        "strike": 133.83,
+        "iv_pct": 21.9
       },
       {
         "moneyness_pct": 115,
-        "strike": 140.05,
-        "iv_pct": 29.6
+        "strike": 139.91,
+        "iv_pct": 21.1
       },
       {
         "moneyness_pct": 120,
-        "strike": 146.14,
-        "iv_pct": 32.2
+        "strike": 145.99,
+        "iv_pct": 20.7
       },
       {
         "moneyness_pct": 125,
-        "strike": 152.22,
-        "iv_pct": 35.7
+        "strike": 152.08,
+        "iv_pct": 20.5
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-19",
+    "as_of_date": "2026-12-22",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

@@ -1,13 +1,13 @@
 {
-  "run_id": "22762ebb-2c77-4bb6-9a0a-7b60d97b939e",
-  "generated_at": "2026-12-20T00:25:16.494648+00:00",
+  "run_id": "89861afe-e11e-4559-8594-fa8fc2a5db77",
+  "generated_at": "2026-12-22T03:37:05.149489+00:00",
   "company": {
     "ticker": "COST",
     "name": "Costco Wholesale Corp.",
     "etf": "XLP",
     "sector": "Consumer Staples",
     "rating": "AA",
-    "spot_price": 1041.02
+    "spot_price": 1030.56
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -275,80 +275,80 @@
     ]
   },
   "options": {
-    "expiry": "2027-02-19",
-    "source": "LISTED_OPTIONS_CHAIN",
-    "realized_vol_60d_pct": 20.4,
+    "expiry": "60D Constant Maturity",
+    "source": "REALIZED_VOL_SKEW_MODEL",
+    "realized_vol_60d_pct": 19.8,
     "signal": {
-      "atm_iv_pct": 21.3,
-      "put25_iv_pct": 23.5,
-      "call25_iv_pct": 21.2,
-      "skew_25d_pts": 2.3,
-      "otm80_put_iv_pct": 31.1,
-      "option_implied_cds_bps": 75.0,
-      "option_cds_basis_bps": 19.0,
+      "atm_iv_pct": 21.0,
+      "put25_iv_pct": 23.4,
+      "call25_iv_pct": 19.2,
+      "skew_25d_pts": 4.2,
+      "otm80_put_iv_pct": 28.8,
+      "option_implied_cds_bps": 64.9,
+      "option_cds_basis_bps": 8.9,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 780.77,
-        "iv_pct": 35.6
+        "strike": 772.92,
+        "iv_pct": 31.4
       },
       {
         "moneyness_pct": 80,
-        "strike": 832.82,
-        "iv_pct": 31.1
+        "strike": 824.45,
+        "iv_pct": 28.8
       },
       {
         "moneyness_pct": 85,
-        "strike": 884.87,
-        "iv_pct": 27.4
+        "strike": 875.98,
+        "iv_pct": 26.4
       },
       {
         "moneyness_pct": 90,
-        "strike": 936.92,
-        "iv_pct": 24.5
+        "strike": 927.5,
+        "iv_pct": 24.4
       },
       {
         "moneyness_pct": 95,
-        "strike": 988.97,
+        "strike": 979.03,
         "iv_pct": 22.5
       },
       {
         "moneyness_pct": 100,
-        "strike": 1041.02,
-        "iv_pct": 21.3
-      },
-      {
-        "moneyness_pct": 105,
-        "strike": 1093.07,
+        "strike": 1030.56,
         "iv_pct": 21.0
       },
       {
+        "moneyness_pct": 105,
+        "strike": 1082.09,
+        "iv_pct": 19.7
+      },
+      {
         "moneyness_pct": 110,
-        "strike": 1145.12,
-        "iv_pct": 21.5
+        "strike": 1133.62,
+        "iv_pct": 18.8
       },
       {
         "moneyness_pct": 115,
-        "strike": 1197.17,
-        "iv_pct": 22.8
+        "strike": 1185.14,
+        "iv_pct": 18.0
       },
       {
         "moneyness_pct": 120,
-        "strike": 1249.22,
-        "iv_pct": 25.0
+        "strike": 1236.67,
+        "iv_pct": 17.6
       },
       {
         "moneyness_pct": 125,
-        "strike": 1301.28,
-        "iv_pct": 28.0
+        "strike": 1288.2,
+        "iv_pct": 17.4
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-19",
+    "as_of_date": "2026-12-22",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

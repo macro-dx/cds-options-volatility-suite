@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T00:25:16.658481+00:00",
-  "rates_source": "FRED_TREASURY_OAS",
+  "generated_at": "2026-12-22T03:37:08.667409+00:00",
+  "rates_source": "FALLBACK_CURVE",
   "issuers": [
     {
       "ticker": "WMT",
@@ -14,10 +14,10 @@
       "cva_csa_k": 16.7,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 27.7,
-      "skew_25d_pts": 2.4,
-      "option_implied_cds_bps": 93.1,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 24.1,
+      "skew_25d_pts": 4.2,
+      "option_implied_cds_bps": 70.5,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "COST",
@@ -31,10 +31,10 @@
       "cva_csa_k": 16.1,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 21.3,
-      "skew_25d_pts": 2.3,
-      "option_implied_cds_bps": 75.0,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 21.0,
+      "skew_25d_pts": 4.2,
+      "option_implied_cds_bps": 64.9,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "PG",
@@ -48,10 +48,10 @@
       "cva_csa_k": 16.4,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 21.2,
-      "skew_25d_pts": 4.7,
-      "option_implied_cds_bps": 76.3,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 21.9,
+      "skew_25d_pts": 4.2,
+      "option_implied_cds_bps": 66.5,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "KO",
@@ -65,10 +65,10 @@
       "cva_csa_k": 19.2,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 20.8,
-      "skew_25d_pts": 3.4,
-      "option_implied_cds_bps": 78.9,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 19.0,
+      "skew_25d_pts": 4.2,
+      "option_implied_cds_bps": 61.4,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "PM",
@@ -82,10 +82,10 @@
       "cva_csa_k": 24.5,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 30.7,
-      "skew_25d_pts": 2.6,
-      "option_implied_cds_bps": 92.8,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 29.1,
+      "skew_25d_pts": 4.2,
+      "option_implied_cds_bps": 80.0,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "GE",
@@ -99,10 +99,10 @@
       "cva_csa_k": 22.2,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 34.1,
-      "skew_25d_pts": 3.9,
-      "option_implied_cds_bps": 96.9,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 38.2,
+      "skew_25d_pts": 4.1,
+      "option_implied_cds_bps": 99.0,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "RTX",
@@ -116,10 +116,10 @@
       "cva_csa_k": 30.1,
       "netting_benefit_pct": 62.6,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 29.2,
-      "skew_25d_pts": 2.2,
-      "option_implied_cds_bps": 78.8,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 26.3,
+      "skew_25d_pts": 4.2,
+      "option_implied_cds_bps": 74.6,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "CAT",
@@ -133,10 +133,10 @@
       "cva_csa_k": 21.7,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 44.6,
-      "skew_25d_pts": 2.2,
-      "option_implied_cds_bps": 99.8,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 54.9,
+      "skew_25d_pts": 4.2,
+      "option_implied_cds_bps": 137.8,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "DE",
@@ -150,10 +150,10 @@
       "cva_csa_k": 22.0,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 37.4,
-      "skew_25d_pts": 1.2,
-      "option_implied_cds_bps": 71.8,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 33.6,
+      "skew_25d_pts": 4.2,
+      "option_implied_cds_bps": 89.2,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "UNP",
@@ -167,10 +167,10 @@
       "cva_csa_k": 22.8,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 29.3,
-      "skew_25d_pts": 0.8,
-      "option_implied_cds_bps": 68.0,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 23.6,
+      "skew_25d_pts": 4.2,
+      "option_implied_cds_bps": 69.6,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "LIN",
@@ -184,9 +184,9 @@
       "cva_csa_k": 20.6,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 19.2,
+      "atm_iv_pct": 19.3,
       "skew_25d_pts": 4.2,
-      "option_implied_cds_bps": 61.7,
+      "option_implied_cds_bps": 61.9,
       "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
@@ -201,10 +201,10 @@
       "cva_csa_k": 33.3,
       "netting_benefit_pct": 62.6,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 44.6,
-      "skew_25d_pts": 0.7,
-      "option_implied_cds_bps": 96.9,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 51.7,
+      "skew_25d_pts": 4.1,
+      "option_implied_cds_bps": 130.0,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "VMC",
@@ -218,10 +218,10 @@
       "cva_csa_k": 33.9,
       "netting_benefit_pct": 62.6,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 36.2,
-      "skew_25d_pts": 0.7,
-      "option_implied_cds_bps": 71.1,
-      "options_source": "LISTED_OPTIONS_CHAIN"
+      "atm_iv_pct": 33.8,
+      "skew_25d_pts": 4.2,
+      "option_implied_cds_bps": 89.6,
+      "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
       "ticker": "ECL",
@@ -235,9 +235,9 @@
       "cva_csa_k": 21.1,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 22.9,
+      "atm_iv_pct": 22.7,
       "skew_25d_pts": 4.2,
-      "option_implied_cds_bps": 68.3,
+      "option_implied_cds_bps": 67.9,
       "options_source": "REALIZED_VOL_SKEW_MODEL"
     },
     {
@@ -252,9 +252,9 @@
       "cva_csa_k": 34.4,
       "netting_benefit_pct": 62.6,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 32.6,
-      "skew_25d_pts": 4.1,
-      "option_implied_cds_bps": 87.1,
+      "atm_iv_pct": 32.5,
+      "skew_25d_pts": 4.2,
+      "option_implied_cds_bps": 86.9,
       "options_source": "REALIZED_VOL_SKEW_MODEL"
     }
   ]
