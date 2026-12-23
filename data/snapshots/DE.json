@@ -1,6 +1,6 @@
 {
-  "run_id": "f4705b8d-e105-4387-90c9-04f746245c90",
-  "generated_at": "2026-12-22T03:37:07.069615+00:00",
+  "run_id": "eda52234-5637-4960-854f-a57cc6efef41",
+  "generated_at": "2026-12-23T02:59:08.474996+00:00",
   "company": {
     "ticker": "DE",
     "name": "Deere & Company",
@@ -275,29 +275,29 @@
     ]
   },
   "options": {
-    "expiry": "60D Constant Maturity",
-    "source": "REALIZED_VOL_SKEW_MODEL",
+    "expiry": "2027-02-19",
+    "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 31.7,
     "signal": {
-      "atm_iv_pct": 33.6,
-      "put25_iv_pct": 36.0,
-      "call25_iv_pct": 31.8,
-      "skew_25d_pts": 4.2,
-      "otm80_put_iv_pct": 41.4,
-      "option_implied_cds_bps": 89.2,
-      "option_cds_basis_bps": 12.2,
+      "atm_iv_pct": 35.0,
+      "put25_iv_pct": 36.6,
+      "call25_iv_pct": 34.4,
+      "skew_25d_pts": 2.2,
+      "otm80_put_iv_pct": 41.1,
+      "option_implied_cds_bps": 83.9,
+      "option_cds_basis_bps": 6.9,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 470.28,
-        "iv_pct": 44.0
+        "iv_pct": 43.6
       },
       {
         "moneyness_pct": 80,
         "strike": 501.63,
-        "iv_pct": 41.4
+        "iv_pct": 41.1
       },
       {
         "moneyness_pct": 85,
@@ -307,48 +307,48 @@
       {
         "moneyness_pct": 90,
         "strike": 564.34,
-        "iv_pct": 36.9
+        "iv_pct": 37.3
       },
       {
         "moneyness_pct": 95,
         "strike": 595.69,
-        "iv_pct": 35.1
+        "iv_pct": 36.0
       },
       {
         "moneyness_pct": 100,
         "strike": 627.04,
-        "iv_pct": 33.6
+        "iv_pct": 35.0
       },
       {
         "moneyness_pct": 105,
         "strike": 658.39,
-        "iv_pct": 32.3
+        "iv_pct": 34.5
       },
       {
         "moneyness_pct": 110,
         "strike": 689.74,
-        "iv_pct": 31.4
+        "iv_pct": 34.3
       },
       {
         "moneyness_pct": 115,
         "strike": 721.1,
-        "iv_pct": 30.6
+        "iv_pct": 34.4
       },
       {
         "moneyness_pct": 120,
         "strike": 752.45,
-        "iv_pct": 30.2
+        "iv_pct": 35.0
       },
       {
         "moneyness_pct": 125,
         "strike": 783.8,
-        "iv_pct": 30.0
+        "iv_pct": 35.9
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-22",
+    "as_of_date": "2026-12-23",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

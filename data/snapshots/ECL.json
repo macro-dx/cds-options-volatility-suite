@@ -1,6 +1,6 @@
 {
-  "run_id": "8bd1e9c2-c30d-4809-aa77-9fcfe9298488",
-  "generated_at": "2026-12-22T03:37:08.401222+00:00",
+  "run_id": "f36c1009-9235-422f-9043-f5d1bc4da168",
+  "generated_at": "2026-12-23T02:59:11.509886+00:00",
   "company": {
     "ticker": "ECL",
     "name": "Ecolab Inc.",
@@ -348,7 +348,7 @@
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-22",
+    "as_of_date": "2026-12-23",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

@@ -1,6 +1,6 @@
 {
-  "run_id": "6b951449-a4bf-4107-be18-8689a7c67212",
-  "generated_at": "2026-12-22T03:37:07.582823+00:00",
+  "run_id": "8fa140eb-b436-4a3c-96ac-9a7fcd0185f4",
+  "generated_at": "2026-12-23T02:59:09.883990+00:00",
   "company": {
     "ticker": "LIN",
     "name": "Linde plc",
@@ -348,7 +348,7 @@
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-22",
+    "as_of_date": "2026-12-23",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,
