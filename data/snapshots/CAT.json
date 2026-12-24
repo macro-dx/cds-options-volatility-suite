@@ -1,13 +1,13 @@
 {
-  "run_id": "b06053ed-c031-47d1-a29d-62a2ef385ad4",
-  "generated_at": "2026-12-23T02:59:08.063480+00:00",
+  "run_id": "3e4486d7-dd76-49b9-a105-9530543688a6",
+  "generated_at": "2026-12-24T02:57:49.561174+00:00",
   "company": {
     "ticker": "CAT",
     "name": "Caterpillar Inc.",
     "etf": "XLI",
     "sector": "Industrials",
     "rating": "A",
-    "spot_price": 581.44
+    "spot_price": 586.4
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -277,78 +277,78 @@
   "options": {
     "expiry": "2027-02-19",
     "source": "LISTED_OPTIONS_CHAIN",
-    "realized_vol_60d_pct": 51.8,
+    "realized_vol_60d_pct": 52.0,
     "signal": {
-      "atm_iv_pct": 43.6,
-      "put25_iv_pct": 45.0,
-      "call25_iv_pct": 43.0,
-      "skew_25d_pts": 2.0,
-      "otm80_put_iv_pct": 48.3,
-      "option_implied_cds_bps": 96.1,
-      "option_cds_basis_bps": 20.1,
+      "atm_iv_pct": 43.2,
+      "put25_iv_pct": 44.7,
+      "call25_iv_pct": 42.2,
+      "skew_25d_pts": 2.5,
+      "otm80_put_iv_pct": 48.0,
+      "option_implied_cds_bps": 95.7,
+      "option_cds_basis_bps": 19.7,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 436.08,
-        "iv_pct": 50.1
+        "strike": 439.8,
+        "iv_pct": 49.7
       },
       {
         "moneyness_pct": 80,
-        "strike": 465.15,
-        "iv_pct": 48.3
+        "strike": 469.12,
+        "iv_pct": 48.0
       },
       {
         "moneyness_pct": 85,
-        "strike": 494.22,
-        "iv_pct": 46.8
+        "strike": 498.44,
+        "iv_pct": 46.5
       },
       {
         "moneyness_pct": 90,
-        "strike": 523.3,
-        "iv_pct": 45.5
+        "strike": 527.76,
+        "iv_pct": 45.2
       },
       {
         "moneyness_pct": 95,
-        "strike": 552.37,
-        "iv_pct": 44.4
+        "strike": 557.08,
+        "iv_pct": 44.1
       },
       {
         "moneyness_pct": 100,
-        "strike": 581.44,
-        "iv_pct": 43.6
+        "strike": 586.4,
+        "iv_pct": 43.2
       },
       {
         "moneyness_pct": 105,
-        "strike": 610.51,
-        "iv_pct": 43.1
+        "strike": 615.72,
+        "iv_pct": 42.5
       },
       {
         "moneyness_pct": 110,
-        "strike": 639.58,
-        "iv_pct": 42.8
+        "strike": 645.04,
+        "iv_pct": 42.0
       },
       {
         "moneyness_pct": 115,
-        "strike": 668.66,
-        "iv_pct": 42.7
+        "strike": 674.36,
+        "iv_pct": 41.8
       },
       {
         "moneyness_pct": 120,
-        "strike": 697.73,
-        "iv_pct": 42.9
+        "strike": 703.68,
+        "iv_pct": 41.7
       },
       {
         "moneyness_pct": 125,
-        "strike": 726.8,
-        "iv_pct": 43.3
+        "strike": 733.0,
+        "iv_pct": 41.8
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-24",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

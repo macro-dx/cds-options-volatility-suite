@@ -1,13 +1,13 @@
 {
-  "run_id": "cf545e8b-7cb0-402d-aec0-3f4e2d7e635e",
-  "generated_at": "2026-12-23T02:59:10.403460+00:00",
+  "run_id": "be21f2d2-3396-4201-8821-4300a409c3af",
+  "generated_at": "2026-12-24T02:57:52.403567+00:00",
   "company": {
     "ticker": "NEM",
     "name": "Newmont Corporation",
     "etf": "XLB",
     "sector": "Materials",
     "rating": "BBB",
-    "spot_price": 106.69
+    "spot_price": 107.8
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -277,78 +277,78 @@
   "options": {
     "expiry": "2027-02-19",
     "source": "LISTED_OPTIONS_CHAIN",
-    "realized_vol_60d_pct": 48.7,
+    "realized_vol_60d_pct": 47.9,
     "signal": {
-      "atm_iv_pct": 42.4,
-      "put25_iv_pct": 43.7,
-      "call25_iv_pct": 42.5,
-      "skew_25d_pts": 1.2,
-      "otm80_put_iv_pct": 48.4,
-      "option_implied_cds_bps": 99.6,
-      "option_cds_basis_bps": -19.4,
+      "atm_iv_pct": 41.4,
+      "put25_iv_pct": 42.5,
+      "call25_iv_pct": 41.7,
+      "skew_25d_pts": 0.8,
+      "otm80_put_iv_pct": 46.8,
+      "option_implied_cds_bps": 94.5,
+      "option_cds_basis_bps": -24.5,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 80.02,
-        "iv_pct": 51.3
+        "strike": 80.85,
+        "iv_pct": 49.5
       },
       {
         "moneyness_pct": 80,
-        "strike": 85.35,
-        "iv_pct": 48.4
+        "strike": 86.24,
+        "iv_pct": 46.8
       },
       {
         "moneyness_pct": 85,
-        "strike": 90.69,
-        "iv_pct": 46.1
+        "strike": 91.63,
+        "iv_pct": 44.6
       },
       {
         "moneyness_pct": 90,
-        "strike": 96.02,
-        "iv_pct": 44.3
+        "strike": 97.02,
+        "iv_pct": 43.0
       },
       {
         "moneyness_pct": 95,
-        "strike": 101.36,
-        "iv_pct": 43.1
+        "strike": 102.41,
+        "iv_pct": 41.9
       },
       {
         "moneyness_pct": 100,
-        "strike": 106.69,
-        "iv_pct": 42.4
+        "strike": 107.8,
+        "iv_pct": 41.4
       },
       {
         "moneyness_pct": 105,
-        "strike": 112.02,
-        "iv_pct": 42.3
+        "strike": 113.19,
+        "iv_pct": 41.4
       },
       {
         "moneyness_pct": 110,
-        "strike": 117.36,
-        "iv_pct": 42.7
+        "strike": 118.58,
+        "iv_pct": 42.0
       },
       {
         "moneyness_pct": 115,
-        "strike": 122.69,
-        "iv_pct": 43.6
+        "strike": 123.97,
+        "iv_pct": 43.1
       },
       {
         "moneyness_pct": 120,
-        "strike": 128.03,
-        "iv_pct": 45.1
+        "strike": 129.36,
+        "iv_pct": 44.8
       },
       {
         "moneyness_pct": 125,
-        "strike": 133.36,
-        "iv_pct": 47.2
+        "strike": 134.75,
+        "iv_pct": 47.0
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-24",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

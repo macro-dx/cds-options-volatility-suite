@@ -1,13 +1,13 @@
 {
-  "run_id": "eda52234-5637-4960-854f-a57cc6efef41",
-  "generated_at": "2026-12-23T02:59:08.474996+00:00",
+  "run_id": "f28647fb-ef40-4068-bd0b-a009d45829ae",
+  "generated_at": "2026-12-24T02:57:50.523352+00:00",
   "company": {
     "ticker": "DE",
     "name": "Deere & Company",
     "etf": "XLI",
     "sector": "Industrials",
     "rating": "A",
-    "spot_price": 627.04
+    "spot_price": 638.08
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 31.7,
     "signal": {
-      "atm_iv_pct": 35.0,
-      "put25_iv_pct": 36.6,
-      "call25_iv_pct": 34.4,
-      "skew_25d_pts": 2.2,
-      "otm80_put_iv_pct": 41.1,
-      "option_implied_cds_bps": 83.9,
-      "option_cds_basis_bps": 6.9,
+      "atm_iv_pct": 34.3,
+      "put25_iv_pct": 36.2,
+      "call25_iv_pct": 33.6,
+      "skew_25d_pts": 2.6,
+      "otm80_put_iv_pct": 42.0,
+      "option_implied_cds_bps": 90.2,
+      "option_cds_basis_bps": 13.2,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 470.28,
-        "iv_pct": 43.6
+        "strike": 478.56,
+        "iv_pct": 45.3
       },
       {
         "moneyness_pct": 80,
-        "strike": 501.63,
-        "iv_pct": 41.1
+        "strike": 510.46,
+        "iv_pct": 42.0
       },
       {
         "moneyness_pct": 85,
-        "strike": 532.98,
-        "iv_pct": 39.0
+        "strike": 542.37,
+        "iv_pct": 39.3
       },
       {
         "moneyness_pct": 90,
-        "strike": 564.34,
-        "iv_pct": 37.3
+        "strike": 574.27,
+        "iv_pct": 37.1
       },
       {
         "moneyness_pct": 95,
-        "strike": 595.69,
-        "iv_pct": 36.0
+        "strike": 606.18,
+        "iv_pct": 35.4
       },
       {
         "moneyness_pct": 100,
-        "strike": 627.04,
-        "iv_pct": 35.0
-      },
-      {
-        "moneyness_pct": 105,
-        "strike": 658.39,
-        "iv_pct": 34.5
-      },
-      {
-        "moneyness_pct": 110,
-        "strike": 689.74,
+        "strike": 638.08,
         "iv_pct": 34.3
       },
       {
+        "moneyness_pct": 105,
+        "strike": 669.98,
+        "iv_pct": 33.6
+      },
+      {
+        "moneyness_pct": 110,
+        "strike": 701.89,
+        "iv_pct": 33.6
+      },
+      {
         "moneyness_pct": 115,
-        "strike": 721.1,
-        "iv_pct": 34.4
+        "strike": 733.79,
+        "iv_pct": 34.0
       },
       {
         "moneyness_pct": 120,
-        "strike": 752.45,
+        "strike": 765.7,
         "iv_pct": 35.0
       },
       {
         "moneyness_pct": 125,
-        "strike": 783.8,
-        "iv_pct": 35.9
+        "strike": 797.6,
+        "iv_pct": 36.6
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-23",
+    "as_of_date": "2026-12-24",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,
