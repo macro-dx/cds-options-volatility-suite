@@ -1,13 +1,13 @@
 {
-  "run_id": "a4283a0a-7978-4de3-9e94-68c1369d82f7",
-  "generated_at": "2026-12-24T02:57:52.984788+00:00",
+  "run_id": "d6638e12-31e8-442f-b32d-0b448daee2fc",
+  "generated_at": "2026-12-25T02:49:59.972389+00:00",
   "company": {
     "ticker": "VMC",
     "name": "Vulcan Materials Co.",
     "etf": "XLB",
     "sector": "Materials",
     "rating": "BBB",
-    "spot_price": 283.45
+    "spot_price": 286.24
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 31.9,
     "signal": {
-      "atm_iv_pct": 33.4,
-      "put25_iv_pct": 36.0,
-      "call25_iv_pct": 33.0,
-      "skew_25d_pts": 3.0,
-      "otm80_put_iv_pct": 44.7,
-      "option_implied_cds_bps": 105.6,
-      "option_cds_basis_bps": -15.4,
+      "atm_iv_pct": 33.1,
+      "put25_iv_pct": 35.5,
+      "call25_iv_pct": 33.5,
+      "skew_25d_pts": 2.0,
+      "otm80_put_iv_pct": 44.8,
+      "option_implied_cds_bps": 106.9,
+      "option_cds_basis_bps": -14.1,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 212.59,
-        "iv_pct": 49.8
+        "strike": 214.68,
+        "iv_pct": 50.5
       },
       {
         "moneyness_pct": 80,
-        "strike": 226.76,
-        "iv_pct": 44.7
+        "strike": 228.99,
+        "iv_pct": 44.8
       },
       {
         "moneyness_pct": 85,
-        "strike": 240.93,
-        "iv_pct": 40.5
+        "strike": 243.3,
+        "iv_pct": 40.2
       },
       {
         "moneyness_pct": 90,
-        "strike": 255.11,
-        "iv_pct": 37.2
+        "strike": 257.62,
+        "iv_pct": 36.7
       },
       {
         "moneyness_pct": 95,
-        "strike": 269.28,
-        "iv_pct": 34.9
+        "strike": 271.93,
+        "iv_pct": 34.4
       },
       {
         "moneyness_pct": 100,
-        "strike": 283.45,
-        "iv_pct": 33.4
+        "strike": 286.24,
+        "iv_pct": 33.1
       },
       {
         "moneyness_pct": 105,
-        "strike": 297.62,
-        "iv_pct": 32.8
+        "strike": 300.55,
+        "iv_pct": 33.0
       },
       {
         "moneyness_pct": 110,
-        "strike": 311.8,
-        "iv_pct": 33.2
+        "strike": 314.86,
+        "iv_pct": 34.0
       },
       {
         "moneyness_pct": 115,
-        "strike": 325.97,
-        "iv_pct": 34.5
+        "strike": 329.18,
+        "iv_pct": 36.1
       },
       {
         "moneyness_pct": 120,
-        "strike": 340.14,
-        "iv_pct": 36.6
+        "strike": 343.49,
+        "iv_pct": 39.3
       },
       {
         "moneyness_pct": 125,
-        "strike": 354.31,
-        "iv_pct": 39.7
+        "strike": 357.8,
+        "iv_pct": 43.6
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-24",
+    "as_of_date": "2026-12-25",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

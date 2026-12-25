@@ -1,13 +1,13 @@
 {
-  "run_id": "9f4ccad4-7a26-4733-848b-cdf3ba2ad128",
-  "generated_at": "2026-12-24T02:57:49.067783+00:00",
+  "run_id": "385dc4eb-e8ed-47bf-9826-1bf9dcb8cd48",
+  "generated_at": "2026-12-25T02:49:56.614246+00:00",
   "company": {
     "ticker": "RTX",
     "name": "RTX Corporation",
     "etf": "XLI",
     "sector": "Industrials",
     "rating": "BBB",
-    "spot_price": 209.39
+    "spot_price": 211.38
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 24.8,
     "signal": {
-      "atm_iv_pct": 27.0,
-      "put25_iv_pct": 29.1,
-      "call25_iv_pct": 27.2,
-      "skew_25d_pts": 1.9,
-      "otm80_put_iv_pct": 36.6,
-      "option_implied_cds_bps": 84.6,
-      "option_cds_basis_bps": -22.4,
-      "signal_regime": "Options skew aligned with credit spreads"
+      "atm_iv_pct": 26.1,
+      "put25_iv_pct": 28.1,
+      "call25_iv_pct": 25.4,
+      "skew_25d_pts": 2.7,
+      "otm80_put_iv_pct": 34.0,
+      "option_implied_cds_bps": 74.7,
+      "option_cds_basis_bps": -32.3,
+      "signal_regime": "CDS wider than equity option tail pricing"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 157.04,
-        "iv_pct": 41.2
+        "strike": 158.54,
+        "iv_pct": 37.4
       },
       {
         "moneyness_pct": 80,
-        "strike": 167.51,
-        "iv_pct": 36.6
+        "strike": 169.1,
+        "iv_pct": 34.0
       },
       {
         "moneyness_pct": 85,
-        "strike": 177.98,
-        "iv_pct": 32.9
+        "strike": 179.67,
+        "iv_pct": 31.3
       },
       {
         "moneyness_pct": 90,
-        "strike": 188.45,
-        "iv_pct": 30.0
+        "strike": 190.24,
+        "iv_pct": 29.0
       },
       {
         "moneyness_pct": 95,
-        "strike": 198.92,
-        "iv_pct": 28.1
+        "strike": 200.81,
+        "iv_pct": 27.3
       },
       {
         "moneyness_pct": 100,
-        "strike": 209.39,
-        "iv_pct": 27.0
+        "strike": 211.38,
+        "iv_pct": 26.1
       },
       {
         "moneyness_pct": 105,
-        "strike": 219.86,
-        "iv_pct": 26.9
+        "strike": 221.95,
+        "iv_pct": 25.4
       },
       {
         "moneyness_pct": 110,
-        "strike": 230.33,
-        "iv_pct": 27.6
+        "strike": 232.52,
+        "iv_pct": 25.3
       },
       {
         "moneyness_pct": 115,
-        "strike": 240.8,
-        "iv_pct": 29.3
+        "strike": 243.09,
+        "iv_pct": 25.7
       },
       {
         "moneyness_pct": 120,
-        "strike": 251.27,
-        "iv_pct": 31.8
+        "strike": 253.66,
+        "iv_pct": 26.6
       },
       {
         "moneyness_pct": 125,
-        "strike": 261.74,
-        "iv_pct": 35.3
+        "strike": 264.23,
+        "iv_pct": 28.1
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-24",
+    "as_of_date": "2026-12-25",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

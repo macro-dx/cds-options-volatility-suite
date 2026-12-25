@@ -1,13 +1,13 @@
 {
-  "run_id": "22bc9d17-397e-4a10-b709-2c6126cbd112",
-  "generated_at": "2026-12-24T02:57:47.565187+00:00",
+  "run_id": "a73226cc-30c9-40a5-8cef-6d56400f2461",
+  "generated_at": "2026-12-25T02:49:54.931492+00:00",
   "company": {
     "ticker": "KO",
     "name": "The Coca-Cola Company",
     "etf": "XLP",
     "sector": "Consumer Staples",
     "rating": "A",
-    "spot_price": 93.59
+    "spot_price": 94.07
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -277,78 +277,78 @@
   "options": {
     "expiry": "2027-02-19",
     "source": "LISTED_OPTIONS_CHAIN",
-    "realized_vol_60d_pct": 17.8,
+    "realized_vol_60d_pct": 17.7,
     "signal": {
-      "atm_iv_pct": 20.1,
+      "atm_iv_pct": 20.0,
       "put25_iv_pct": 22.2,
-      "call25_iv_pct": 20.3,
-      "skew_25d_pts": 1.9,
-      "otm80_put_iv_pct": 30.1,
-      "option_implied_cds_bps": 73.9,
-      "option_cds_basis_bps": 6.9,
+      "call25_iv_pct": 19.9,
+      "skew_25d_pts": 2.3,
+      "otm80_put_iv_pct": 29.6,
+      "option_implied_cds_bps": 71.8,
+      "option_cds_basis_bps": 4.8,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 70.19,
-        "iv_pct": 34.9
+        "strike": 70.55,
+        "iv_pct": 34.0
       },
       {
         "moneyness_pct": 80,
-        "strike": 74.87,
-        "iv_pct": 30.1
+        "strike": 75.26,
+        "iv_pct": 29.6
       },
       {
         "moneyness_pct": 85,
-        "strike": 79.55,
-        "iv_pct": 26.2
+        "strike": 79.96,
+        "iv_pct": 26.0
       },
       {
         "moneyness_pct": 90,
-        "strike": 84.23,
-        "iv_pct": 23.3
+        "strike": 84.66,
+        "iv_pct": 23.2
       },
       {
         "moneyness_pct": 95,
-        "strike": 88.91,
+        "strike": 89.37,
         "iv_pct": 21.2
       },
       {
         "moneyness_pct": 100,
-        "strike": 93.59,
-        "iv_pct": 20.1
+        "strike": 94.07,
+        "iv_pct": 20.0
       },
       {
         "moneyness_pct": 105,
-        "strike": 98.27,
-        "iv_pct": 19.9
+        "strike": 98.77,
+        "iv_pct": 19.7
       },
       {
         "moneyness_pct": 110,
-        "strike": 102.95,
-        "iv_pct": 20.7
+        "strike": 103.48,
+        "iv_pct": 20.1
       },
       {
         "moneyness_pct": 115,
-        "strike": 107.63,
-        "iv_pct": 22.3
+        "strike": 108.18,
+        "iv_pct": 21.4
       },
       {
         "moneyness_pct": 120,
-        "strike": 112.31,
-        "iv_pct": 24.9
+        "strike": 112.88,
+        "iv_pct": 23.5
       },
       {
         "moneyness_pct": 125,
-        "strike": 116.99,
-        "iv_pct": 28.4
+        "strike": 117.59,
+        "iv_pct": 26.4
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-24",
+    "as_of_date": "2026-12-25",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,
