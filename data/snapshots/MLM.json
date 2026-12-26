@@ -1,6 +1,6 @@
 {
-  "run_id": "cf9e241e-82ae-47be-9a44-336ceaccde62",
-  "generated_at": "2026-12-25T02:50:01.012840+00:00",
+  "run_id": "80a33172-6a00-43cd-902c-1b037017331c",
+  "generated_at": "2026-12-26T02:41:49.066588+00:00",
   "company": {
     "ticker": "MLM",
     "name": "Martin Marietta Materials",
@@ -348,7 +348,7 @@
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-25",
+    "as_of_date": "2026-12-26",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

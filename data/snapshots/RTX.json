@@ -1,6 +1,6 @@
 {
-  "run_id": "385dc4eb-e8ed-47bf-9826-1bf9dcb8cd48",
-  "generated_at": "2026-12-25T02:49:56.614246+00:00",
+  "run_id": "8308bc78-b67b-46cc-83eb-fec8b437b61a",
+  "generated_at": "2026-12-26T02:41:46.337609+00:00",
   "company": {
     "ticker": "RTX",
     "name": "RTX Corporation",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 24.8,
     "signal": {
-      "atm_iv_pct": 26.1,
-      "put25_iv_pct": 28.1,
-      "call25_iv_pct": 25.4,
-      "skew_25d_pts": 2.7,
-      "otm80_put_iv_pct": 34.0,
-      "option_implied_cds_bps": 74.7,
-      "option_cds_basis_bps": -32.3,
+      "atm_iv_pct": 26.3,
+      "put25_iv_pct": 28.4,
+      "call25_iv_pct": 25.6,
+      "skew_25d_pts": 2.8,
+      "otm80_put_iv_pct": 34.4,
+      "option_implied_cds_bps": 76.0,
+      "option_cds_basis_bps": -31.0,
       "signal_regime": "CDS wider than equity option tail pricing"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 158.54,
-        "iv_pct": 37.4
+        "iv_pct": 37.7
       },
       {
         "moneyness_pct": 80,
         "strike": 169.1,
-        "iv_pct": 34.0
+        "iv_pct": 34.4
       },
       {
         "moneyness_pct": 85,
         "strike": 179.67,
-        "iv_pct": 31.3
+        "iv_pct": 31.5
       },
       {
         "moneyness_pct": 90,
         "strike": 190.24,
-        "iv_pct": 29.0
+        "iv_pct": 29.2
       },
       {
         "moneyness_pct": 95,
         "strike": 200.81,
-        "iv_pct": 27.3
+        "iv_pct": 27.5
       },
       {
         "moneyness_pct": 100,
         "strike": 211.38,
-        "iv_pct": 26.1
+        "iv_pct": 26.3
       },
       {
         "moneyness_pct": 105,
         "strike": 221.95,
-        "iv_pct": 25.4
+        "iv_pct": 25.6
       },
       {
         "moneyness_pct": 110,
         "strike": 232.52,
-        "iv_pct": 25.3
+        "iv_pct": 25.5
       },
       {
         "moneyness_pct": 115,
         "strike": 243.09,
-        "iv_pct": 25.7
+        "iv_pct": 25.9
       },
       {
         "moneyness_pct": 120,
         "strike": 253.66,
-        "iv_pct": 26.6
+        "iv_pct": 26.9
       },
       {
         "moneyness_pct": 125,
         "strike": 264.23,
-        "iv_pct": 28.1
+        "iv_pct": 28.3
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-25",
+    "as_of_date": "2026-12-26",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

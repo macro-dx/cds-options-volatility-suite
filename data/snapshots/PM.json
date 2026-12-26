@@ -1,6 +1,6 @@
 {
-  "run_id": "55f242a9-32bf-4e55-b3c4-6b234605b63d",
-  "generated_at": "2026-12-25T02:49:55.435180+00:00",
+  "run_id": "d3f6daf6-9c79-407a-9318-e9f4e6b22a6c",
+  "generated_at": "2026-12-26T02:41:45.570673+00:00",
   "company": {
     "ticker": "PM",
     "name": "Philip Morris International",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 27.3,
     "signal": {
-      "atm_iv_pct": 28.3,
-      "put25_iv_pct": 30.7,
-      "call25_iv_pct": 27.7,
+      "atm_iv_pct": 28.6,
+      "put25_iv_pct": 30.9,
+      "call25_iv_pct": 27.9,
       "skew_25d_pts": 3.0,
-      "otm80_put_iv_pct": 37.7,
-      "option_implied_cds_bps": 86.2,
-      "option_cds_basis_bps": 0.2,
+      "otm80_put_iv_pct": 38.1,
+      "option_implied_cds_bps": 87.2,
+      "option_cds_basis_bps": 1.2,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 138.28,
-        "iv_pct": 41.8
+        "iv_pct": 42.1
       },
       {
         "moneyness_pct": 80,
         "strike": 147.5,
-        "iv_pct": 37.7
+        "iv_pct": 38.1
       },
       {
         "moneyness_pct": 85,
         "strike": 156.71,
-        "iv_pct": 34.4
+        "iv_pct": 34.7
       },
       {
         "moneyness_pct": 90,
         "strike": 165.93,
-        "iv_pct": 31.7
+        "iv_pct": 32.0
       },
       {
         "moneyness_pct": 95,
         "strike": 175.15,
-        "iv_pct": 29.7
+        "iv_pct": 29.9
       },
       {
         "moneyness_pct": 100,
         "strike": 184.37,
-        "iv_pct": 28.3
+        "iv_pct": 28.6
       },
       {
         "moneyness_pct": 105,
         "strike": 193.59,
-        "iv_pct": 27.7
+        "iv_pct": 27.9
       },
       {
         "moneyness_pct": 110,
         "strike": 202.81,
-        "iv_pct": 27.7
+        "iv_pct": 27.9
       },
       {
         "moneyness_pct": 115,
         "strike": 212.03,
-        "iv_pct": 28.3
+        "iv_pct": 28.6
       },
       {
         "moneyness_pct": 120,
         "strike": 221.24,
-        "iv_pct": 29.7
+        "iv_pct": 30.0
       },
       {
         "moneyness_pct": 125,
         "strike": 230.46,
-        "iv_pct": 31.7
+        "iv_pct": 32.0
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-25",
+    "as_of_date": "2026-12-26",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

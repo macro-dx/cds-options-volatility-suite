@@ -1,6 +1,6 @@
 {
-  "run_id": "3a76395e-590a-4454-9000-eee86b207f2e",
-  "generated_at": "2026-12-25T02:49:53.784871+00:00",
+  "run_id": "4be638ff-66db-4723-abaa-1a0a5db67073",
+  "generated_at": "2026-12-26T02:41:44.262156+00:00",
   "company": {
     "ticker": "COST",
     "name": "Costco Wholesale Corp.",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 19.7,
     "signal": {
-      "atm_iv_pct": 19.2,
-      "put25_iv_pct": 21.6,
-      "call25_iv_pct": 19.2,
-      "skew_25d_pts": 2.4,
-      "otm80_put_iv_pct": 30.1,
-      "option_implied_cds_bps": 76.6,
-      "option_cds_basis_bps": 20.6,
+      "atm_iv_pct": 19.4,
+      "put25_iv_pct": 21.9,
+      "call25_iv_pct": 19.4,
+      "skew_25d_pts": 2.5,
+      "otm80_put_iv_pct": 30.4,
+      "option_implied_cds_bps": 77.4,
+      "option_cds_basis_bps": 21.4,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 788.86,
-        "iv_pct": 35.2
+        "iv_pct": 35.5
       },
       {
         "moneyness_pct": 80,
         "strike": 841.45,
-        "iv_pct": 30.1
+        "iv_pct": 30.4
       },
       {
         "moneyness_pct": 85,
         "strike": 894.04,
-        "iv_pct": 26.0
+        "iv_pct": 26.2
       },
       {
         "moneyness_pct": 90,
         "strike": 946.63,
-        "iv_pct": 22.8
+        "iv_pct": 23.0
       },
       {
         "moneyness_pct": 95,
         "strike": 999.22,
-        "iv_pct": 20.5
+        "iv_pct": 20.7
       },
       {
         "moneyness_pct": 100,
         "strike": 1051.81,
-        "iv_pct": 19.2
+        "iv_pct": 19.4
       },
       {
         "moneyness_pct": 105,
         "strike": 1104.4,
-        "iv_pct": 18.9
+        "iv_pct": 19.1
       },
       {
         "moneyness_pct": 110,
         "strike": 1156.99,
-        "iv_pct": 19.5
+        "iv_pct": 19.7
       },
       {
         "moneyness_pct": 115,
         "strike": 1209.58,
-        "iv_pct": 21.0
+        "iv_pct": 21.2
       },
       {
         "moneyness_pct": 120,
         "strike": 1262.17,
-        "iv_pct": 23.5
+        "iv_pct": 23.7
       },
       {
         "moneyness_pct": 125,
         "strike": 1314.76,
-        "iv_pct": 27.0
+        "iv_pct": 27.2
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-25",
+    "as_of_date": "2026-12-26",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

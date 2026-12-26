@@ -1,6 +1,6 @@
 {
-  "run_id": "a73226cc-30c9-40a5-8cef-6d56400f2461",
-  "generated_at": "2026-12-25T02:49:54.931492+00:00",
+  "run_id": "056039f7-d756-4a70-90e5-d59409243192",
+  "generated_at": "2026-12-26T02:41:44.963778+00:00",
   "company": {
     "ticker": "KO",
     "name": "The Coca-Cola Company",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 17.7,
     "signal": {
-      "atm_iv_pct": 20.0,
-      "put25_iv_pct": 22.2,
-      "call25_iv_pct": 19.9,
+      "atm_iv_pct": 20.2,
+      "put25_iv_pct": 22.4,
+      "call25_iv_pct": 20.1,
       "skew_25d_pts": 2.3,
-      "otm80_put_iv_pct": 29.6,
-      "option_implied_cds_bps": 71.8,
-      "option_cds_basis_bps": 4.8,
+      "otm80_put_iv_pct": 29.9,
+      "option_implied_cds_bps": 72.6,
+      "option_cds_basis_bps": 5.6,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 70.55,
-        "iv_pct": 34.0
+        "iv_pct": 34.3
       },
       {
         "moneyness_pct": 80,
         "strike": 75.26,
-        "iv_pct": 29.6
+        "iv_pct": 29.9
       },
       {
         "moneyness_pct": 85,
         "strike": 79.96,
-        "iv_pct": 26.0
+        "iv_pct": 26.2
       },
       {
         "moneyness_pct": 90,
         "strike": 84.66,
-        "iv_pct": 23.2
+        "iv_pct": 23.4
       },
       {
         "moneyness_pct": 95,
         "strike": 89.37,
-        "iv_pct": 21.2
+        "iv_pct": 21.4
       },
       {
         "moneyness_pct": 100,
         "strike": 94.07,
-        "iv_pct": 20.0
+        "iv_pct": 20.2
       },
       {
         "moneyness_pct": 105,
         "strike": 98.77,
-        "iv_pct": 19.7
+        "iv_pct": 19.9
       },
       {
         "moneyness_pct": 110,
         "strike": 103.48,
-        "iv_pct": 20.1
+        "iv_pct": 20.3
       },
       {
         "moneyness_pct": 115,
         "strike": 108.18,
-        "iv_pct": 21.4
+        "iv_pct": 21.6
       },
       {
         "moneyness_pct": 120,
         "strike": 112.88,
-        "iv_pct": 23.5
+        "iv_pct": 23.7
       },
       {
         "moneyness_pct": 125,
         "strike": 117.59,
-        "iv_pct": 26.4
+        "iv_pct": 26.7
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-25",
+    "as_of_date": "2026-12-26",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,
