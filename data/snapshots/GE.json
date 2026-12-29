@@ -1,13 +1,13 @@
 {
-  "run_id": "d444ea28-02c7-4ad7-9d07-e0ef480e7484",
-  "generated_at": "2026-12-26T02:41:45.992499+00:00",
+  "run_id": "916e0f06-5bfe-4abf-9755-58042a880483",
+  "generated_at": "2026-12-29T04:29:14.331264+00:00",
   "company": {
     "ticker": "GE",
     "name": "GE Aerospace",
     "etf": "XLI",
     "sector": "Industrials",
     "rating": "A",
-    "spot_price": 360.12
+    "spot_price": 359.23
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 35.6,
     "signal": {
-      "atm_iv_pct": 31.2,
-      "put25_iv_pct": 33.7,
-      "call25_iv_pct": 30.2,
-      "skew_25d_pts": 3.5,
-      "otm80_put_iv_pct": 40.2,
-      "option_implied_cds_bps": 90.0,
-      "option_cds_basis_bps": 12.0,
+      "atm_iv_pct": 33.0,
+      "put25_iv_pct": 35.1,
+      "call25_iv_pct": 32.0,
+      "skew_25d_pts": 3.1,
+      "otm80_put_iv_pct": 40.5,
+      "option_implied_cds_bps": 86.5,
+      "option_cds_basis_bps": 8.5,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 270.09,
-        "iv_pct": 43.8
+        "strike": 269.42,
+        "iv_pct": 43.3
       },
       {
         "moneyness_pct": 80,
-        "strike": 288.1,
-        "iv_pct": 40.2
+        "strike": 287.38,
+        "iv_pct": 40.5
       },
       {
         "moneyness_pct": 85,
-        "strike": 306.1,
-        "iv_pct": 37.1
+        "strike": 305.35,
+        "iv_pct": 38.0
       },
       {
         "moneyness_pct": 90,
-        "strike": 324.11,
-        "iv_pct": 34.6
+        "strike": 323.31,
+        "iv_pct": 36.0
       },
       {
         "moneyness_pct": 95,
-        "strike": 342.11,
-        "iv_pct": 32.7
+        "strike": 341.27,
+        "iv_pct": 34.3
       },
       {
         "moneyness_pct": 100,
-        "strike": 360.12,
-        "iv_pct": 31.2
+        "strike": 359.23,
+        "iv_pct": 33.0
       },
       {
         "moneyness_pct": 105,
-        "strike": 378.13,
-        "iv_pct": 30.4
+        "strike": 377.19,
+        "iv_pct": 32.2
       },
       {
         "moneyness_pct": 110,
-        "strike": 396.13,
-        "iv_pct": 30.0
+        "strike": 395.15,
+        "iv_pct": 31.7
       },
       {
         "moneyness_pct": 115,
-        "strike": 414.14,
-        "iv_pct": 30.3
+        "strike": 413.11,
+        "iv_pct": 31.6
       },
       {
         "moneyness_pct": 120,
-        "strike": 432.14,
-        "iv_pct": 31.0
+        "strike": 431.08,
+        "iv_pct": 31.9
       },
       {
         "moneyness_pct": 125,
-        "strike": 450.15,
-        "iv_pct": 32.4
+        "strike": 449.04,
+        "iv_pct": 32.6
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-26",
+    "as_of_date": "2026-12-29",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

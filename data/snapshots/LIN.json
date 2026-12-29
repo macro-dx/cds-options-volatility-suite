@@ -1,13 +1,13 @@
 {
-  "run_id": "7576cd46-7668-4826-ab6f-8b9dad195596",
-  "generated_at": "2026-12-26T02:41:47.715560+00:00",
+  "run_id": "8918ea2e-4eda-42e9-96df-c3a97919e29d",
+  "generated_at": "2026-12-29T04:29:16.147168+00:00",
   "company": {
     "ticker": "LIN",
     "name": "Linde plc",
     "etf": "XLB",
     "sector": "Materials",
     "rating": "A",
-    "spot_price": 508.25
+    "spot_price": 510.27
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -275,80 +275,80 @@
     ]
   },
   "options": {
-    "expiry": "60D Constant Maturity",
-    "source": "REALIZED_VOL_SKEW_MODEL",
-    "realized_vol_60d_pct": 18.3,
+    "expiry": "2027-02-19",
+    "source": "LISTED_OPTIONS_CHAIN",
+    "realized_vol_60d_pct": 18.1,
     "signal": {
-      "atm_iv_pct": 19.4,
-      "put25_iv_pct": 21.9,
-      "call25_iv_pct": 17.6,
-      "skew_25d_pts": 4.3,
-      "otm80_put_iv_pct": 27.2,
-      "option_implied_cds_bps": 62.1,
-      "option_cds_basis_bps": -9.9,
-      "signal_regime": "Options skew aligned with credit spreads"
+      "atm_iv_pct": 22.0,
+      "put25_iv_pct": 25.8,
+      "call25_iv_pct": 24.4,
+      "skew_25d_pts": 1.4,
+      "otm80_put_iv_pct": 43.4,
+      "option_implied_cds_bps": 131.9,
+      "option_cds_basis_bps": 59.9,
+      "signal_regime": "Options pricing elevated crash tail vs. CDS"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 381.19,
-        "iv_pct": 29.8
+        "strike": 382.7,
+        "iv_pct": 54.8
       },
       {
         "moneyness_pct": 80,
-        "strike": 406.6,
-        "iv_pct": 27.2
+        "strike": 408.22,
+        "iv_pct": 43.4
       },
       {
         "moneyness_pct": 85,
-        "strike": 432.01,
-        "iv_pct": 24.8
+        "strike": 433.73,
+        "iv_pct": 34.4
       },
       {
         "moneyness_pct": 90,
-        "strike": 457.43,
-        "iv_pct": 22.8
+        "strike": 459.24,
+        "iv_pct": 27.8
       },
       {
         "moneyness_pct": 95,
-        "strike": 482.84,
-        "iv_pct": 20.9
+        "strike": 484.76,
+        "iv_pct": 23.7
       },
       {
         "moneyness_pct": 100,
-        "strike": 508.25,
-        "iv_pct": 19.4
+        "strike": 510.27,
+        "iv_pct": 22.0
       },
       {
         "moneyness_pct": 105,
-        "strike": 533.66,
-        "iv_pct": 18.1
+        "strike": 535.78,
+        "iv_pct": 22.8
       },
       {
         "moneyness_pct": 110,
-        "strike": 559.08,
-        "iv_pct": 17.1
+        "strike": 561.3,
+        "iv_pct": 26.0
       },
       {
         "moneyness_pct": 115,
-        "strike": 584.49,
-        "iv_pct": 16.4
+        "strike": 586.81,
+        "iv_pct": 31.6
       },
       {
         "moneyness_pct": 120,
-        "strike": 609.9,
-        "iv_pct": 16.0
+        "strike": 612.32,
+        "iv_pct": 39.7
       },
       {
         "moneyness_pct": 125,
-        "strike": 635.31,
-        "iv_pct": 15.8
+        "strike": 637.84,
+        "iv_pct": 50.2
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-26",
+    "as_of_date": "2026-12-29",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,
