@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:07:07.972414+00:00",
+  "generated_at": "2026-12-31T03:13:11.026446+00:00",
   "rates_source": "FALLBACK_CURVE",
   "issuers": [
     {
@@ -14,9 +14,9 @@
       "cva_csa_k": 16.7,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 27.5,
+      "atm_iv_pct": 29.3,
       "skew_25d_pts": 3.6,
-      "option_implied_cds_bps": 100.4,
+      "option_implied_cds_bps": 94.4,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -31,9 +31,9 @@
       "cva_csa_k": 16.1,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 20.1,
-      "skew_25d_pts": 3.5,
-      "option_implied_cds_bps": 84.4,
+      "atm_iv_pct": 21.6,
+      "skew_25d_pts": 3.1,
+      "option_implied_cds_bps": 78.4,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -48,9 +48,9 @@
       "cva_csa_k": 16.4,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 20.1,
-      "skew_25d_pts": 6.3,
-      "option_implied_cds_bps": 95.9,
+      "atm_iv_pct": 20.8,
+      "skew_25d_pts": 6.2,
+      "option_implied_cds_bps": 95.2,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -65,9 +65,9 @@
       "cva_csa_k": 19.2,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 21.1,
-      "skew_25d_pts": 2.2,
-      "option_implied_cds_bps": 74.2,
+      "atm_iv_pct": 20.8,
+      "skew_25d_pts": 2.1,
+      "option_implied_cds_bps": 84.2,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -82,9 +82,9 @@
       "cva_csa_k": 24.5,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 28.2,
-      "skew_25d_pts": 2.8,
-      "option_implied_cds_bps": 98.0,
+      "atm_iv_pct": 30.8,
+      "skew_25d_pts": 2.3,
+      "option_implied_cds_bps": 87.3,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -99,9 +99,9 @@
       "cva_csa_k": 22.2,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 33.6,
-      "skew_25d_pts": 3.2,
-      "option_implied_cds_bps": 86.3,
+      "atm_iv_pct": 36.5,
+      "skew_25d_pts": 3.1,
+      "option_implied_cds_bps": 92.9,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -116,9 +116,9 @@
       "cva_csa_k": 30.1,
       "netting_benefit_pct": 62.6,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 26.8,
-      "skew_25d_pts": 1.9,
-      "option_implied_cds_bps": 87.6,
+      "atm_iv_pct": 29.2,
+      "skew_25d_pts": 2.9,
+      "option_implied_cds_bps": 87.4,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -133,9 +133,9 @@
       "cva_csa_k": 21.7,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 44.3,
-      "skew_25d_pts": 1.6,
-      "option_implied_cds_bps": 89.5,
+      "atm_iv_pct": 43.6,
+      "skew_25d_pts": 2.7,
+      "option_implied_cds_bps": 98.5,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -150,9 +150,9 @@
       "cva_csa_k": 22.0,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 34.8,
-      "skew_25d_pts": 2.0,
-      "option_implied_cds_bps": 97.9,
+      "atm_iv_pct": 36.5,
+      "skew_25d_pts": 1.9,
+      "option_implied_cds_bps": 89.5,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -167,9 +167,9 @@
       "cva_csa_k": 22.8,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 25.3,
-      "skew_25d_pts": 1.4,
-      "option_implied_cds_bps": 54.0,
+      "atm_iv_pct": 26.3,
+      "skew_25d_pts": 0.7,
+      "option_implied_cds_bps": 45.8,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -184,9 +184,9 @@
       "cva_csa_k": 20.6,
       "netting_benefit_pct": 62.7,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 22.9,
-      "skew_25d_pts": 1.8,
-      "option_implied_cds_bps": 128.8,
+      "atm_iv_pct": 22.8,
+      "skew_25d_pts": 2.3,
+      "option_implied_cds_bps": 140.6,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -201,9 +201,9 @@
       "cva_csa_k": 33.3,
       "netting_benefit_pct": 62.6,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 40.9,
-      "skew_25d_pts": 0.7,
-      "option_implied_cds_bps": 99.1,
+      "atm_iv_pct": 42.2,
+      "skew_25d_pts": 1.0,
+      "option_implied_cds_bps": 100.1,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -218,9 +218,9 @@
       "cva_csa_k": 33.9,
       "netting_benefit_pct": 62.6,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 33.9,
-      "skew_25d_pts": 2.4,
-      "option_implied_cds_bps": 113.8,
+      "atm_iv_pct": 35.7,
+      "skew_25d_pts": 2.2,
+      "option_implied_cds_bps": 108.5,
       "options_source": "LISTED_OPTIONS_CHAIN"
     },
     {
@@ -252,9 +252,9 @@
       "cva_csa_k": 34.4,
       "netting_benefit_pct": 62.6,
       "peak_pfe_csa_m": 2.35,
-      "atm_iv_pct": 37.3,
-      "skew_25d_pts": 1.0,
-      "option_implied_cds_bps": 80.7,
+      "atm_iv_pct": 37.2,
+      "skew_25d_pts": 0.8,
+      "option_implied_cds_bps": 90.1,
       "options_source": "LISTED_OPTIONS_CHAIN"
     }
   ]
