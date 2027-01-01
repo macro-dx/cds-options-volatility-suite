@@ -1,13 +1,13 @@
 {
-  "run_id": "f0e2b987-b0c0-40cb-81ff-3b45507e57f7",
-  "generated_at": "2026-12-31T03:13:08.834404+00:00",
+  "run_id": "43235365-d7f1-450e-9575-1865351cd2e7",
+  "generated_at": "2027-01-01T03:22:29.179595+00:00",
   "company": {
     "ticker": "UNP",
     "name": "Union Pacific Corp.",
     "etf": "XLI",
     "sector": "Industrials",
     "rating": "A",
-    "spot_price": 291.18
+    "spot_price": 288.77
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 22.2,
     "signal": {
-      "atm_iv_pct": 26.3,
-      "put25_iv_pct": 26.8,
-      "call25_iv_pct": 26.1,
+      "atm_iv_pct": 26.5,
+      "put25_iv_pct": 27.6,
+      "call25_iv_pct": 26.9,
       "skew_25d_pts": 0.7,
-      "otm80_put_iv_pct": 28.1,
-      "option_implied_cds_bps": 45.8,
-      "option_cds_basis_bps": -34.2,
-      "signal_regime": "CDS wider than equity option tail pricing"
+      "otm80_put_iv_pct": 32.1,
+      "option_implied_cds_bps": 64.4,
+      "option_cds_basis_bps": -15.6,
+      "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 218.38,
-        "iv_pct": 28.8
+        "strike": 216.58,
+        "iv_pct": 35.0
       },
       {
         "moneyness_pct": 80,
-        "strike": 232.94,
-        "iv_pct": 28.1
+        "strike": 231.02,
+        "iv_pct": 32.1
       },
       {
         "moneyness_pct": 85,
-        "strike": 247.5,
-        "iv_pct": 27.5
+        "strike": 245.45,
+        "iv_pct": 29.9
       },
       {
         "moneyness_pct": 90,
-        "strike": 262.06,
-        "iv_pct": 27.0
+        "strike": 259.89,
+        "iv_pct": 28.2
       },
       {
         "moneyness_pct": 95,
-        "strike": 276.62,
-        "iv_pct": 26.6
+        "strike": 274.33,
+        "iv_pct": 27.1
       },
       {
         "moneyness_pct": 100,
-        "strike": 291.18,
-        "iv_pct": 26.3
+        "strike": 288.77,
+        "iv_pct": 26.5
       },
       {
         "moneyness_pct": 105,
-        "strike": 305.74,
-        "iv_pct": 26.1
+        "strike": 303.21,
+        "iv_pct": 26.6
       },
       {
         "moneyness_pct": 110,
-        "strike": 320.3,
-        "iv_pct": 26.0
+        "strike": 317.65,
+        "iv_pct": 27.2
       },
       {
         "moneyness_pct": 115,
-        "strike": 334.86,
-        "iv_pct": 26.0
+        "strike": 332.09,
+        "iv_pct": 28.4
       },
       {
         "moneyness_pct": 120,
-        "strike": 349.42,
-        "iv_pct": 26.1
+        "strike": 346.52,
+        "iv_pct": 30.1
       },
       {
         "moneyness_pct": 125,
-        "strike": 363.97,
-        "iv_pct": 26.3
+        "strike": 360.96,
+        "iv_pct": 32.5
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-31",
+    "as_of_date": "2027-01-01",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

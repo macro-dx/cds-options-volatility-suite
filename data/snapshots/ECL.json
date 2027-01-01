@@ -1,13 +1,13 @@
 {
-  "run_id": "f6d017b9-71e1-4b36-8397-c07d06861bfb",
-  "generated_at": "2026-12-31T03:13:10.571953+00:00",
+  "run_id": "c4b985b4-cb24-4561-9816-3d264885e367",
+  "generated_at": "2027-01-01T03:22:30.537115+00:00",
   "company": {
     "ticker": "ECL",
     "name": "Ecolab Inc.",
     "etf": "XLB",
     "sector": "Materials",
     "rating": "A",
-    "spot_price": 304.19
+    "spot_price": 299.56
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -275,80 +275,80 @@
     ]
   },
   "options": {
-    "expiry": "60D Constant Maturity",
-    "source": "REALIZED_VOL_SKEW_MODEL",
-    "realized_vol_60d_pct": 20.9,
+    "expiry": "2027-02-19",
+    "source": "LISTED_OPTIONS_CHAIN",
+    "realized_vol_60d_pct": 21.1,
     "signal": {
-      "atm_iv_pct": 22.2,
-      "put25_iv_pct": 24.6,
-      "call25_iv_pct": 20.4,
-      "skew_25d_pts": 4.2,
-      "otm80_put_iv_pct": 30.0,
-      "option_implied_cds_bps": 67.0,
-      "option_cds_basis_bps": -7.0,
+      "atm_iv_pct": 28.8,
+      "put25_iv_pct": 30.4,
+      "call25_iv_pct": 29.0,
+      "skew_25d_pts": 1.4,
+      "otm80_put_iv_pct": 36.4,
+      "option_implied_cds_bps": 78.5,
+      "option_cds_basis_bps": 4.5,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 228.14,
-        "iv_pct": 32.6
+        "strike": 224.67,
+        "iv_pct": 40.1
       },
       {
         "moneyness_pct": 80,
-        "strike": 243.35,
-        "iv_pct": 30.0
+        "strike": 239.65,
+        "iv_pct": 36.4
       },
       {
         "moneyness_pct": 85,
-        "strike": 258.56,
-        "iv_pct": 27.6
+        "strike": 254.63,
+        "iv_pct": 33.4
       },
       {
         "moneyness_pct": 90,
-        "strike": 273.77,
-        "iv_pct": 25.6
+        "strike": 269.6,
+        "iv_pct": 31.2
       },
       {
         "moneyness_pct": 95,
-        "strike": 288.98,
-        "iv_pct": 23.7
+        "strike": 284.58,
+        "iv_pct": 29.6
       },
       {
         "moneyness_pct": 100,
-        "strike": 304.19,
-        "iv_pct": 22.2
+        "strike": 299.56,
+        "iv_pct": 28.8
       },
       {
         "moneyness_pct": 105,
-        "strike": 319.4,
-        "iv_pct": 20.9
+        "strike": 314.54,
+        "iv_pct": 28.7
       },
       {
         "moneyness_pct": 110,
-        "strike": 334.61,
-        "iv_pct": 19.9
+        "strike": 329.52,
+        "iv_pct": 29.3
       },
       {
         "moneyness_pct": 115,
-        "strike": 349.82,
-        "iv_pct": 19.2
+        "strike": 344.49,
+        "iv_pct": 30.7
       },
       {
         "moneyness_pct": 120,
-        "strike": 365.03,
-        "iv_pct": 18.8
+        "strike": 359.47,
+        "iv_pct": 32.7
       },
       {
         "moneyness_pct": 125,
-        "strike": 380.24,
-        "iv_pct": 18.6
+        "strike": 374.45,
+        "iv_pct": 35.5
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-31",
+    "as_of_date": "2027-01-01",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

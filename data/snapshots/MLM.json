@@ -1,13 +1,13 @@
 {
-  "run_id": "b806b9ab-417a-4984-adc8-89a24d1281ce",
-  "generated_at": "2026-12-31T03:13:11.025450+00:00",
+  "run_id": "239d1abe-66c8-475c-b3cc-a9645b87899e",
+  "generated_at": "2027-01-01T03:22:30.843772+00:00",
   "company": {
     "ticker": "MLM",
     "name": "Martin Marietta Materials",
     "etf": "XLB",
     "sector": "Materials",
     "rating": "BBB",
-    "spot_price": 558.27
+    "spot_price": 550.84
   },
   "cds": {
     "running_coupon_bps": 100.0,
@@ -277,78 +277,78 @@
   "options": {
     "expiry": "2027-02-19",
     "source": "LISTED_OPTIONS_CHAIN",
-    "realized_vol_60d_pct": 30.7,
+    "realized_vol_60d_pct": 30.8,
     "signal": {
       "atm_iv_pct": 37.2,
-      "put25_iv_pct": 38.4,
-      "call25_iv_pct": 37.6,
-      "skew_25d_pts": 0.8,
-      "otm80_put_iv_pct": 43.6,
-      "option_implied_cds_bps": 90.1,
-      "option_cds_basis_bps": -32.9,
-      "signal_regime": "CDS wider than equity option tail pricing"
+      "put25_iv_pct": 39.7,
+      "call25_iv_pct": 36.7,
+      "skew_25d_pts": 3.0,
+      "otm80_put_iv_pct": 47.6,
+      "option_implied_cds_bps": 109.3,
+      "option_cds_basis_bps": -13.7,
+      "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
-        "strike": 418.7,
-        "iv_pct": 46.9
+        "strike": 413.13,
+        "iv_pct": 52.2
       },
       {
         "moneyness_pct": 80,
-        "strike": 446.62,
-        "iv_pct": 43.6
+        "strike": 440.67,
+        "iv_pct": 47.6
       },
       {
         "moneyness_pct": 85,
-        "strike": 474.53,
-        "iv_pct": 41.0
+        "strike": 468.21,
+        "iv_pct": 43.8
       },
       {
         "moneyness_pct": 90,
-        "strike": 502.44,
-        "iv_pct": 39.0
+        "strike": 495.76,
+        "iv_pct": 40.8
       },
       {
         "moneyness_pct": 95,
-        "strike": 530.36,
-        "iv_pct": 37.8
+        "strike": 523.3,
+        "iv_pct": 38.6
       },
       {
         "moneyness_pct": 100,
-        "strike": 558.27,
+        "strike": 550.84,
         "iv_pct": 37.2
       },
       {
         "moneyness_pct": 105,
-        "strike": 586.18,
-        "iv_pct": 37.3
+        "strike": 578.38,
+        "iv_pct": 36.6
       },
       {
         "moneyness_pct": 110,
-        "strike": 614.1,
-        "iv_pct": 38.0
+        "strike": 605.92,
+        "iv_pct": 36.8
       },
       {
         "moneyness_pct": 115,
-        "strike": 642.01,
-        "iv_pct": 39.5
+        "strike": 633.47,
+        "iv_pct": 37.8
       },
       {
         "moneyness_pct": 120,
-        "strike": 669.92,
-        "iv_pct": 41.6
+        "strike": 661.01,
+        "iv_pct": 39.6
       },
       {
         "moneyness_pct": 125,
-        "strike": 697.84,
-        "iv_pct": 44.4
+        "strike": 688.55,
+        "iv_pct": 42.2
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2026-12-31",
+    "as_of_date": "2027-01-01",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,
