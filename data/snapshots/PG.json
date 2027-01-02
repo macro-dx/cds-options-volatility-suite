@@ -1,6 +1,6 @@
 {
-  "run_id": "0bdae2aa-9d8f-453b-93d6-d7c62b12b4e4",
-  "generated_at": "2027-01-01T03:22:26.704479+00:00",
+  "run_id": "264b4f8d-e871-4b8f-92be-c85003a3b1f3",
+  "generated_at": "2027-01-02T02:58:36.233448+00:00",
   "company": {
     "ticker": "PG",
     "name": "Procter & Gamble Co.",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 19.8,
     "signal": {
-      "atm_iv_pct": 20.5,
-      "put25_iv_pct": 25.6,
-      "call25_iv_pct": 18.2,
-      "skew_25d_pts": 7.4,
-      "otm80_put_iv_pct": 39.4,
-      "option_implied_cds_bps": 117.3,
-      "option_cds_basis_bps": 60.3,
+      "atm_iv_pct": 20.7,
+      "put25_iv_pct": 25.9,
+      "call25_iv_pct": 18.4,
+      "skew_25d_pts": 7.5,
+      "otm80_put_iv_pct": 39.8,
+      "option_implied_cds_bps": 118.6,
+      "option_cds_basis_bps": 61.6,
       "signal_regime": "Options pricing elevated crash tail vs. CDS"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 129.47,
-        "iv_pct": 47.0
+        "iv_pct": 47.5
       },
       {
         "moneyness_pct": 80,
         "strike": 138.1,
-        "iv_pct": 39.4
+        "iv_pct": 39.8
       },
       {
         "moneyness_pct": 85,
         "strike": 146.74,
-        "iv_pct": 33.0
+        "iv_pct": 33.3
       },
       {
         "moneyness_pct": 90,
         "strike": 155.37,
-        "iv_pct": 27.7
+        "iv_pct": 28.0
       },
       {
         "moneyness_pct": 95,
         "strike": 164.0,
-        "iv_pct": 23.5
+        "iv_pct": 23.8
       },
       {
         "moneyness_pct": 100,
         "strike": 172.63,
-        "iv_pct": 20.5
+        "iv_pct": 20.7
       },
       {
         "moneyness_pct": 105,
         "strike": 181.26,
-        "iv_pct": 18.6
+        "iv_pct": 18.8
       },
       {
         "moneyness_pct": 110,
         "strike": 189.89,
-        "iv_pct": 17.9
+        "iv_pct": 18.0
       },
       {
         "moneyness_pct": 115,
         "strike": 198.52,
-        "iv_pct": 18.3
+        "iv_pct": 18.4
       },
       {
         "moneyness_pct": 120,
         "strike": 207.16,
-        "iv_pct": 19.8
+        "iv_pct": 20.0
       },
       {
         "moneyness_pct": 125,
         "strike": 215.79,
-        "iv_pct": 22.5
+        "iv_pct": 22.7
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2027-01-01",
+    "as_of_date": "2027-01-02",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

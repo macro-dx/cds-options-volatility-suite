@@ -1,6 +1,6 @@
 {
-  "run_id": "2b6db773-8a53-4dad-b03d-0192d42364ff",
-  "generated_at": "2027-01-01T03:22:29.868916+00:00",
+  "run_id": "133dba14-b3c7-4933-923c-1145967a790a",
+  "generated_at": "2027-01-02T02:58:40.175242+00:00",
   "company": {
     "ticker": "NEM",
     "name": "Newmont Corporation",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 48.1,
     "signal": {
-      "atm_iv_pct": 43.1,
-      "put25_iv_pct": 44.1,
-      "call25_iv_pct": 43.0,
+      "atm_iv_pct": 43.5,
+      "put25_iv_pct": 44.6,
+      "call25_iv_pct": 43.5,
       "skew_25d_pts": 1.1,
-      "otm80_put_iv_pct": 47.8,
-      "option_implied_cds_bps": 95.0,
-      "option_cds_basis_bps": -24.0,
+      "otm80_put_iv_pct": 48.3,
+      "option_implied_cds_bps": 96.4,
+      "option_cds_basis_bps": -22.6,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 79.46,
-        "iv_pct": 50.0
+        "iv_pct": 50.6
       },
       {
         "moneyness_pct": 80,
         "strike": 84.76,
-        "iv_pct": 47.8
+        "iv_pct": 48.3
       },
       {
         "moneyness_pct": 85,
         "strike": 90.06,
-        "iv_pct": 46.0
+        "iv_pct": 46.5
       },
       {
         "moneyness_pct": 90,
         "strike": 95.35,
-        "iv_pct": 44.6
+        "iv_pct": 45.1
       },
       {
         "moneyness_pct": 95,
         "strike": 100.65,
-        "iv_pct": 43.6
+        "iv_pct": 44.1
       },
       {
         "moneyness_pct": 100,
         "strike": 105.95,
-        "iv_pct": 43.1
+        "iv_pct": 43.5
       },
       {
         "moneyness_pct": 105,
         "strike": 111.25,
-        "iv_pct": 42.9
+        "iv_pct": 43.3
       },
       {
         "moneyness_pct": 110,
         "strike": 116.54,
-        "iv_pct": 43.1
+        "iv_pct": 43.6
       },
       {
         "moneyness_pct": 115,
         "strike": 121.84,
-        "iv_pct": 43.8
+        "iv_pct": 44.2
       },
       {
         "moneyness_pct": 120,
         "strike": 127.14,
-        "iv_pct": 44.8
+        "iv_pct": 45.3
       },
       {
         "moneyness_pct": 125,
         "strike": 132.44,
-        "iv_pct": 46.3
+        "iv_pct": 46.8
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2027-01-01",
+    "as_of_date": "2027-01-02",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

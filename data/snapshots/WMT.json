@@ -1,6 +1,6 @@
 {
-  "run_id": "9e513169-d8d5-4f6a-aa18-da8a559ade21",
-  "generated_at": "2027-01-01T03:22:26.059948+00:00",
+  "run_id": "166ce3fb-d125-4d49-8151-9190519523a0",
+  "generated_at": "2027-01-02T02:58:35.330453+00:00",
   "company": {
     "ticker": "WMT",
     "name": "Walmart Inc.",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 21.5,
     "signal": {
-      "atm_iv_pct": 28.1,
-      "put25_iv_pct": 30.9,
-      "call25_iv_pct": 28.6,
-      "skew_25d_pts": 2.3,
-      "otm80_put_iv_pct": 41.8,
-      "option_implied_cds_bps": 106.4,
-      "option_cds_basis_bps": 48.4,
+      "atm_iv_pct": 28.4,
+      "put25_iv_pct": 31.3,
+      "call25_iv_pct": 28.8,
+      "skew_25d_pts": 2.5,
+      "otm80_put_iv_pct": 42.2,
+      "option_implied_cds_bps": 107.5,
+      "option_cds_basis_bps": 49.5,
       "signal_regime": "Options pricing elevated crash tail vs. CDS"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 92.41,
-        "iv_pct": 48.4
+        "iv_pct": 48.9
       },
       {
         "moneyness_pct": 80,
         "strike": 98.57,
-        "iv_pct": 41.8
+        "iv_pct": 42.2
       },
       {
         "moneyness_pct": 85,
         "strike": 104.73,
-        "iv_pct": 36.4
+        "iv_pct": 36.8
       },
       {
         "moneyness_pct": 90,
         "strike": 110.89,
-        "iv_pct": 32.3
+        "iv_pct": 32.7
       },
       {
         "moneyness_pct": 95,
         "strike": 117.05,
-        "iv_pct": 29.6
+        "iv_pct": 29.9
       },
       {
         "moneyness_pct": 100,
         "strike": 123.21,
-        "iv_pct": 28.1
+        "iv_pct": 28.4
       },
       {
         "moneyness_pct": 105,
         "strike": 129.37,
-        "iv_pct": 28.0
+        "iv_pct": 28.2
       },
       {
         "moneyness_pct": 110,
         "strike": 135.53,
-        "iv_pct": 29.1
+        "iv_pct": 29.4
       },
       {
         "moneyness_pct": 115,
         "strike": 141.69,
-        "iv_pct": 31.5
+        "iv_pct": 31.9
       },
       {
         "moneyness_pct": 120,
         "strike": 147.85,
-        "iv_pct": 35.3
+        "iv_pct": 35.6
       },
       {
         "moneyness_pct": 125,
         "strike": 154.01,
-        "iv_pct": 40.3
+        "iv_pct": 40.7
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2027-01-01",
+    "as_of_date": "2027-01-02",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

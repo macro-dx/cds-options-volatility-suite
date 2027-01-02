@@ -1,6 +1,6 @@
 {
-  "run_id": "9af8879b-5098-456b-8b7d-6e0fa8c5f35c",
-  "generated_at": "2027-01-01T03:22:29.547879+00:00",
+  "run_id": "e5cde0de-0712-4639-a2a7-fa86bec159dc",
+  "generated_at": "2027-01-02T02:58:39.768040+00:00",
   "company": {
     "ticker": "LIN",
     "name": "Linde plc",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 17.8,
     "signal": {
-      "atm_iv_pct": 23.9,
-      "put25_iv_pct": 27.8,
-      "call25_iv_pct": 24.8,
-      "skew_25d_pts": 3.0,
-      "otm80_put_iv_pct": 43.0,
-      "option_implied_cds_bps": 124.3,
-      "option_cds_basis_bps": 52.3,
+      "atm_iv_pct": 24.2,
+      "put25_iv_pct": 28.1,
+      "call25_iv_pct": 25.0,
+      "skew_25d_pts": 3.1,
+      "otm80_put_iv_pct": 43.5,
+      "option_implied_cds_bps": 125.9,
+      "option_cds_basis_bps": 53.9,
       "signal_regime": "Options pricing elevated crash tail vs. CDS"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 374.34,
-        "iv_pct": 52.5
+        "iv_pct": 53.0
       },
       {
         "moneyness_pct": 80,
         "strike": 399.3,
-        "iv_pct": 43.0
+        "iv_pct": 43.5
       },
       {
         "moneyness_pct": 85,
         "strike": 424.25,
-        "iv_pct": 35.4
+        "iv_pct": 35.8
       },
       {
         "moneyness_pct": 90,
         "strike": 449.21,
-        "iv_pct": 29.7
+        "iv_pct": 30.0
       },
       {
         "moneyness_pct": 95,
         "strike": 474.16,
-        "iv_pct": 25.9
+        "iv_pct": 26.2
       },
       {
         "moneyness_pct": 100,
         "strike": 499.12,
-        "iv_pct": 23.9
+        "iv_pct": 24.2
       },
       {
         "moneyness_pct": 105,
         "strike": 524.08,
-        "iv_pct": 23.9
+        "iv_pct": 24.1
       },
       {
         "moneyness_pct": 110,
         "strike": 549.03,
-        "iv_pct": 25.7
+        "iv_pct": 25.9
       },
       {
         "moneyness_pct": 115,
         "strike": 573.99,
-        "iv_pct": 29.3
+        "iv_pct": 29.6
       },
       {
         "moneyness_pct": 120,
         "strike": 598.94,
-        "iv_pct": 34.9
+        "iv_pct": 35.3
       },
       {
         "moneyness_pct": 125,
         "strike": 623.9,
-        "iv_pct": 42.3
+        "iv_pct": 42.8
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2027-01-01",
+    "as_of_date": "2027-01-02",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

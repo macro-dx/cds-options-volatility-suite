@@ -1,6 +1,6 @@
 {
-  "run_id": "7e648a62-0f67-4627-8d6a-0649c28e01c3",
-  "generated_at": "2027-01-01T03:22:27.708307+00:00",
+  "run_id": "9a83f0a6-21d3-435e-a10f-42e0aef59227",
+  "generated_at": "2027-01-02T02:58:37.472757+00:00",
   "company": {
     "ticker": "GE",
     "name": "GE Aerospace",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 36.3,
     "signal": {
-      "atm_iv_pct": 36.0,
-      "put25_iv_pct": 38.1,
-      "call25_iv_pct": 35.1,
+      "atm_iv_pct": 36.4,
+      "put25_iv_pct": 38.5,
+      "call25_iv_pct": 35.5,
       "skew_25d_pts": 3.0,
-      "otm80_put_iv_pct": 43.9,
-      "option_implied_cds_bps": 94.7,
-      "option_cds_basis_bps": 16.7,
+      "otm80_put_iv_pct": 44.3,
+      "option_implied_cds_bps": 95.6,
+      "option_cds_basis_bps": 17.6,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 255.72,
-        "iv_pct": 47.0
+        "iv_pct": 47.5
       },
       {
         "moneyness_pct": 80,
         "strike": 272.77,
-        "iv_pct": 43.9
+        "iv_pct": 44.3
       },
       {
         "moneyness_pct": 85,
         "strike": 289.82,
-        "iv_pct": 41.2
+        "iv_pct": 41.6
       },
       {
         "moneyness_pct": 90,
         "strike": 306.86,
-        "iv_pct": 39.0
+        "iv_pct": 39.4
       },
       {
         "moneyness_pct": 95,
         "strike": 323.91,
-        "iv_pct": 37.3
+        "iv_pct": 37.6
       },
       {
         "moneyness_pct": 100,
         "strike": 340.96,
-        "iv_pct": 36.0
+        "iv_pct": 36.4
       },
       {
         "moneyness_pct": 105,
         "strike": 358.01,
-        "iv_pct": 35.3
+        "iv_pct": 35.6
       },
       {
         "moneyness_pct": 110,
         "strike": 375.06,
-        "iv_pct": 35.0
+        "iv_pct": 35.3
       },
       {
         "moneyness_pct": 115,
         "strike": 392.1,
-        "iv_pct": 35.2
+        "iv_pct": 35.5
       },
       {
         "moneyness_pct": 120,
         "strike": 409.15,
-        "iv_pct": 35.9
+        "iv_pct": 36.2
       },
       {
         "moneyness_pct": 125,
         "strike": 426.2,
-        "iv_pct": 37.0
+        "iv_pct": 37.4
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2027-01-01",
+    "as_of_date": "2027-01-02",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

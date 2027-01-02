@@ -1,6 +1,6 @@
 {
-  "run_id": "43235365-d7f1-450e-9575-1865351cd2e7",
-  "generated_at": "2027-01-01T03:22:29.179595+00:00",
+  "run_id": "f2d94618-9695-4058-9907-b3b723dcad41",
+  "generated_at": "2027-01-02T02:58:39.364114+00:00",
   "company": {
     "ticker": "UNP",
     "name": "Union Pacific Corp.",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 22.2,
     "signal": {
-      "atm_iv_pct": 26.5,
-      "put25_iv_pct": 27.6,
-      "call25_iv_pct": 26.9,
+      "atm_iv_pct": 26.8,
+      "put25_iv_pct": 27.9,
+      "call25_iv_pct": 27.2,
       "skew_25d_pts": 0.7,
-      "otm80_put_iv_pct": 32.1,
-      "option_implied_cds_bps": 64.4,
-      "option_cds_basis_bps": -15.6,
+      "otm80_put_iv_pct": 32.4,
+      "option_implied_cds_bps": 65.0,
+      "option_cds_basis_bps": -15.0,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 216.58,
-        "iv_pct": 35.0
+        "iv_pct": 35.3
       },
       {
         "moneyness_pct": 80,
         "strike": 231.02,
-        "iv_pct": 32.1
+        "iv_pct": 32.4
       },
       {
         "moneyness_pct": 85,
         "strike": 245.45,
-        "iv_pct": 29.9
+        "iv_pct": 30.2
       },
       {
         "moneyness_pct": 90,
         "strike": 259.89,
-        "iv_pct": 28.2
+        "iv_pct": 28.5
       },
       {
         "moneyness_pct": 95,
         "strike": 274.33,
-        "iv_pct": 27.1
+        "iv_pct": 27.4
       },
       {
         "moneyness_pct": 100,
         "strike": 288.77,
-        "iv_pct": 26.5
+        "iv_pct": 26.8
       },
       {
         "moneyness_pct": 105,
         "strike": 303.21,
-        "iv_pct": 26.6
+        "iv_pct": 26.9
       },
       {
         "moneyness_pct": 110,
         "strike": 317.65,
-        "iv_pct": 27.2
+        "iv_pct": 27.5
       },
       {
         "moneyness_pct": 115,
         "strike": 332.09,
-        "iv_pct": 28.4
+        "iv_pct": 28.7
       },
       {
         "moneyness_pct": 120,
         "strike": 346.52,
-        "iv_pct": 30.1
+        "iv_pct": 30.4
       },
       {
         "moneyness_pct": 125,
         "strike": 360.96,
-        "iv_pct": 32.5
+        "iv_pct": 32.8
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2027-01-01",
+    "as_of_date": "2027-01-02",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

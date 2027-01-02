@@ -1,6 +1,6 @@
 {
-  "run_id": "a2d8ed51-6b7f-4f1a-9790-c9af272b6f59",
-  "generated_at": "2027-01-01T03:22:26.369574+00:00",
+  "run_id": "b37045e5-1220-4619-8818-96262b1654ad",
+  "generated_at": "2027-01-02T02:58:35.743629+00:00",
   "company": {
     "ticker": "COST",
     "name": "Costco Wholesale Corp.",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 19.6,
     "signal": {
-      "atm_iv_pct": 21.0,
-      "put25_iv_pct": 23.4,
-      "call25_iv_pct": 21.2,
+      "atm_iv_pct": 21.2,
+      "put25_iv_pct": 23.7,
+      "call25_iv_pct": 21.5,
       "skew_25d_pts": 2.2,
-      "otm80_put_iv_pct": 32.7,
-      "option_implied_cds_bps": 83.6,
-      "option_cds_basis_bps": 27.6,
+      "otm80_put_iv_pct": 33.1,
+      "option_implied_cds_bps": 84.9,
+      "option_cds_basis_bps": 28.9,
       "signal_regime": "Options pricing elevated crash tail vs. CDS"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 788.53,
-        "iv_pct": 38.5
+        "iv_pct": 38.8
       },
       {
         "moneyness_pct": 80,
         "strike": 841.1,
-        "iv_pct": 32.7
+        "iv_pct": 33.1
       },
       {
         "moneyness_pct": 85,
         "strike": 893.66,
-        "iv_pct": 28.1
+        "iv_pct": 28.4
       },
       {
         "moneyness_pct": 90,
         "strike": 946.23,
-        "iv_pct": 24.6
+        "iv_pct": 24.9
       },
       {
         "moneyness_pct": 95,
         "strike": 998.8,
-        "iv_pct": 22.2
+        "iv_pct": 22.5
       },
       {
         "moneyness_pct": 100,
         "strike": 1051.37,
-        "iv_pct": 21.0
+        "iv_pct": 21.2
       },
       {
         "moneyness_pct": 105,
         "strike": 1103.94,
-        "iv_pct": 20.8
+        "iv_pct": 21.0
       },
       {
         "moneyness_pct": 110,
         "strike": 1156.51,
-        "iv_pct": 21.7
+        "iv_pct": 22.0
       },
       {
         "moneyness_pct": 115,
         "strike": 1209.08,
-        "iv_pct": 23.8
+        "iv_pct": 24.0
       },
       {
         "moneyness_pct": 120,
         "strike": 1261.64,
-        "iv_pct": 27.0
+        "iv_pct": 27.2
       },
       {
         "moneyness_pct": 125,
         "strike": 1314.21,
-        "iv_pct": 31.3
+        "iv_pct": 31.6
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2027-01-01",
+    "as_of_date": "2027-01-02",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

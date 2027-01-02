@@ -1,6 +1,6 @@
 {
-  "run_id": "97040d41-7e5b-4f76-b689-abc39ec96eaa",
-  "generated_at": "2027-01-01T03:22:28.079026+00:00",
+  "run_id": "54eb3535-e40b-4560-bfe6-87799d4c9bee",
+  "generated_at": "2027-01-02T02:58:38.008201+00:00",
   "company": {
     "ticker": "RTX",
     "name": "RTX Corporation",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 24.9,
     "signal": {
-      "atm_iv_pct": 28.6,
-      "put25_iv_pct": 30.9,
-      "call25_iv_pct": 28.6,
+      "atm_iv_pct": 28.9,
+      "put25_iv_pct": 31.2,
+      "call25_iv_pct": 28.9,
       "skew_25d_pts": 2.3,
-      "otm80_put_iv_pct": 39.0,
-      "option_implied_cds_bps": 91.5,
-      "option_cds_basis_bps": -15.5,
+      "otm80_put_iv_pct": 39.4,
+      "option_implied_cds_bps": 92.6,
+      "option_cds_basis_bps": -14.4,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 155.75,
-        "iv_pct": 43.9
+        "iv_pct": 44.3
       },
       {
         "moneyness_pct": 80,
         "strike": 166.13,
-        "iv_pct": 39.0
+        "iv_pct": 39.4
       },
       {
         "moneyness_pct": 85,
         "strike": 176.51,
-        "iv_pct": 35.1
+        "iv_pct": 35.4
       },
       {
         "moneyness_pct": 90,
         "strike": 186.89,
-        "iv_pct": 32.0
+        "iv_pct": 32.3
       },
       {
         "moneyness_pct": 95,
         "strike": 197.28,
-        "iv_pct": 29.9
+        "iv_pct": 30.2
       },
       {
         "moneyness_pct": 100,
         "strike": 207.66,
-        "iv_pct": 28.6
+        "iv_pct": 28.9
       },
       {
         "moneyness_pct": 105,
         "strike": 218.04,
-        "iv_pct": 28.3
+        "iv_pct": 28.6
       },
       {
         "moneyness_pct": 110,
         "strike": 228.43,
-        "iv_pct": 28.9
+        "iv_pct": 29.2
       },
       {
         "moneyness_pct": 115,
         "strike": 238.81,
-        "iv_pct": 30.4
+        "iv_pct": 30.7
       },
       {
         "moneyness_pct": 120,
         "strike": 249.19,
-        "iv_pct": 32.7
+        "iv_pct": 33.1
       },
       {
         "moneyness_pct": 125,
         "strike": 259.58,
-        "iv_pct": 36.0
+        "iv_pct": 36.4
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2027-01-01",
+    "as_of_date": "2027-01-02",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,

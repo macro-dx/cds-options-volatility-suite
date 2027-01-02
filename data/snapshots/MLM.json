@@ -1,6 +1,6 @@
 {
-  "run_id": "239d1abe-66c8-475c-b3cc-a9645b87899e",
-  "generated_at": "2027-01-01T03:22:30.843772+00:00",
+  "run_id": "84c1253e-d1d0-4892-8365-d2ccc52f4297",
+  "generated_at": "2027-01-02T02:58:41.508275+00:00",
   "company": {
     "ticker": "MLM",
     "name": "Martin Marietta Materials",
@@ -279,76 +279,76 @@
     "source": "LISTED_OPTIONS_CHAIN",
     "realized_vol_60d_pct": 30.8,
     "signal": {
-      "atm_iv_pct": 37.2,
-      "put25_iv_pct": 39.7,
-      "call25_iv_pct": 36.7,
+      "atm_iv_pct": 37.6,
+      "put25_iv_pct": 40.1,
+      "call25_iv_pct": 37.1,
       "skew_25d_pts": 3.0,
-      "otm80_put_iv_pct": 47.6,
-      "option_implied_cds_bps": 109.3,
-      "option_cds_basis_bps": -13.7,
+      "otm80_put_iv_pct": 48.1,
+      "option_implied_cds_bps": 110.6,
+      "option_cds_basis_bps": -12.4,
       "signal_regime": "Options skew aligned with credit spreads"
     },
     "smile": [
       {
         "moneyness_pct": 75,
         "strike": 413.13,
-        "iv_pct": 52.2
+        "iv_pct": 52.7
       },
       {
         "moneyness_pct": 80,
         "strike": 440.67,
-        "iv_pct": 47.6
+        "iv_pct": 48.1
       },
       {
         "moneyness_pct": 85,
         "strike": 468.21,
-        "iv_pct": 43.8
+        "iv_pct": 44.2
       },
       {
         "moneyness_pct": 90,
         "strike": 495.76,
-        "iv_pct": 40.8
+        "iv_pct": 41.2
       },
       {
         "moneyness_pct": 95,
         "strike": 523.3,
-        "iv_pct": 38.6
+        "iv_pct": 39.0
       },
       {
         "moneyness_pct": 100,
         "strike": 550.84,
-        "iv_pct": 37.2
+        "iv_pct": 37.6
       },
       {
         "moneyness_pct": 105,
         "strike": 578.38,
-        "iv_pct": 36.6
+        "iv_pct": 37.0
       },
       {
         "moneyness_pct": 110,
         "strike": 605.92,
-        "iv_pct": 36.8
+        "iv_pct": 37.2
       },
       {
         "moneyness_pct": 115,
         "strike": 633.47,
-        "iv_pct": 37.8
+        "iv_pct": 38.2
       },
       {
         "moneyness_pct": 120,
         "strike": 661.01,
-        "iv_pct": 39.6
+        "iv_pct": 40.0
       },
       {
         "moneyness_pct": 125,
         "strike": 688.55,
-        "iv_pct": 42.2
+        "iv_pct": 42.6
       }
     ]
   },
   "market_context": {
     "rates_source": "FALLBACK_CURVE",
-    "as_of_date": "2027-01-01",
+    "as_of_date": "2027-01-02",
     "treasury_pct": {
       "1Y": 4.2,
       "2Y": 4.25,
